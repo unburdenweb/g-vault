@@ -10,9 +10,9 @@ import hashlib
 import html
 import json
 import os
+import re
 import subprocess
 import time
-import urllib.error
 import urllib.request
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -21,7 +21,7 @@ from pathlib import Path
 UID = "703458155"
 MIN_LEVEL = 20
 MIN_RARITY = 5
-USER_AGENT = "genshin-local-vault-sync/1.0"
+USER_AGENT = "genshin-local-vault-sync/1.1"
 MULE_ONLY_NAMES: set[str] = set()
 
 ROOT = Path(__file__).resolve().parent
@@ -66,6 +66,51 @@ PROP_LABELS = {
     "FIGHT_PROP_GRASS_ADD_HURT": ("Dendro%", True),
     "FIGHT_PROP_PHYSICAL_ADD_HURT": ("Phys%", True),
 }
+CHAR_IDS = {
+    "10000125": "Columbina",
+    "10000148": "Alyosha",
+    "10000149": "Anastasya",
+}
+SET_IDS = {
+    "14004": "Maiden Beloved",
+    "15001": "Gladiator's Finale",
+    "15002": "Viridescent Venerer",
+    "15003": "Wanderer's Troupe",
+    "15017": "Tenacity of the Millelith",
+    "15019": "Shimenawa's Reminiscence",
+    "15020": "Emblem of Severed Fate",
+    "15024": "Echoes of an Offering",
+    "15025": "Deepwood Memories",
+    "15026": "Gilded Dreams",
+    "15031": "Marechaussee Hunter",
+    "15032": "Golden Troupe",
+    "15038": "Obsidian Codex",
+    "15042": "Silken Moon's Serenade",
+    "15043": "Aubade of Morningstar and Moon",
+    "15044": "A Day Carved From Rising Winds",
+    "15046": "Disenchantment in Deep Shadow",
+}
+WEAPON_ICONS = {
+    "UI_EquipIcon_Pole_Narukami": "Engulfing Lightning",
+    "UI_EquipIcon_Bow_Narukami": "Thundering Pulse",
+    "UI_EquipIcon_Bow_Kirin": "Aqua Simulacra",
+    "UI_EquipIcon_Sword_Regalis": "Splendor of Tranquil Waters",
+    "UI_EquipIcon_Catalyst_Wheatley": "Cashflow Supervision",
+    "UI_EquipIcon_Catalyst_Brisingamen": "Nocturne's Curtain Call",
+    "UI_EquipIcon_Bow_Zephyrus": "Favonius Warbow",
+    "UI_EquipIcon_Sword_Zephyrus": "Favonius Sword",
+    "UI_EquipIcon_Pole_Zephyrus": "Favonius Lance",
+    "UI_EquipIcon_Catalyst_Pulpfic": "Thrilling Tales",
+    "UI_EquipIcon_Claymore_RadianceSword": "A Thousand Blazing Suns",
+    "UI_EquipIcon_Claymore_Dvalin": "Skyward Pride",
+    "UI_EquipIcon_Bow_Dvalin": "Skyward Harp",
+    "UI_EquipIcon_Bow_Amos": "Amos' Bow",
+    "UI_EquipIcon_Pole_Mori": "The Catch",
+    "UI_EquipIcon_Sword_Fossil": "Sacrificial Sword",
+    "UI_EquipIcon_Claymore_Maria": "Akuoumaru",
+    "UI_EquipIcon_Claymore_MillenniaTuna": "Luxurious Sea-Lord",
+    "UI_EquipIcon_Catalyst_SeeliesLute": "Etherlight Spindlelute",
+}
 
 
 def log(msg: str) -> None:
@@ -102,6 +147,11 @@ def load_meta(force_refresh: bool = False) -> tuple[dict, dict]:
     return loc_en, chars
 
 
+def extract_set_id(icon: str) -> str:
+    m = re.search(r"(\d{5})", icon or "")
+    return m.group(1) if m else (icon or "unknown")
+
+
 def fmt_stat(prop_id: str, val: float | int) -> tuple[str, str]:
     label, is_pct = PROP_LABELS.get(prop_id, (prop_id.replace("FIGHT_PROP_", ""), False))
     if is_pct:
@@ -109,9 +159,9 @@ def fmt_stat(prop_id: str, val: float | int) -> tuple[str, str]:
     return label, f"{int(round(val))}"
 
 
-def artifact_id(set_name: str, slot: str, level: int, main_prop: str, main_val: float, subs: list[dict], roll_ids: list[int]) -> str:
+def artifact_id(set_id: str, slot: str, level: int, main_prop: str, main_val: float, subs: list[dict], roll_ids: list[int]) -> str:
     payload = {
-        "set": set_name,
+        "setId": set_id,
         "slot": slot,
         "lvl": level,
         "main": [main_prop, round(float(main_val), 1)],
@@ -130,8 +180,9 @@ def parse_enka(data: dict, loc_en: dict, chars_meta: dict) -> tuple[list[dict], 
     for avatar in data.get("avatarInfoList") or []:
         aid = str(avatar.get("avatarId", ""))
         name_hash = str((chars_meta.get(aid) or {}).get("NameTextMapHash", ""))
-        char_name = loc_en.get(name_hash, f"ID:{aid}")
-        if char_name.startswith("ID:"):
+        char_name = loc_en.get(name_hash) or CHAR_IDS.get(aid)
+        if not char_name:
+            char_name = f"ID:{aid}"
             missing_hash = True
 
         lvl = avatar.get("propMap", {}).get("4001", {}).get("val", "?")
@@ -146,7 +197,8 @@ def parse_enka(data: dict, loc_en: dict, chars_meta: dict) -> tuple[list[dict], 
             if itype == "ITEM_WEAPON":
                 w = eq.get("weapon") or {}
                 w_hash = str(flat.get("nameTextMapHash") or flat.get("nameTextHashMap") or "")
-                w_name = loc_en.get(w_hash, flat.get("icon", "?"))
+                w_icon = flat.get("icon", "")
+                w_name = loc_en.get(w_hash) or WEAPON_ICONS.get(w_icon) or w_icon or "?"
                 ref = next(iter((w.get("affixMap") or {}).values()), 0) + 1
                 weapon_str = f"{w_name} R{ref} (Lv.{w.get('level', '?')})"
                 continue
@@ -158,11 +210,9 @@ def parse_enka(data: dict, loc_en: dict, chars_meta: dict) -> tuple[list[dict], 
             level = int(rel.get("level", 1)) - 1
             rarity = int(flat.get("rankLevel", 0))
             slot = SLOT_NAMES.get(flat.get("equipType", ""), flat.get("equipType", "?"))
+            set_id = extract_set_id(flat.get("icon", ""))
             set_hash = str(flat.get("setNameTextMapHash") or flat.get("setNameTextHashMap") or "")
-            set_name = loc_en.get(set_hash)
-            if not set_name:
-                set_name = flat.get("icon", f"Set:{set_hash}")
-                missing_hash = True
+            set_name = loc_en.get(set_hash) or SET_IDS.get(set_id) or f"Set {set_id}"
 
             main_raw = flat.get("reliquaryMainstat") or {}
             m_prop = main_raw.get("mainPropId", "?")
@@ -184,10 +234,11 @@ def parse_enka(data: dict, loc_en: dict, chars_meta: dict) -> tuple[list[dict], 
 
             cv = round(2 * cr + cd, 1)
             roll_ids = rel.get("appendPropIdList") or []
-            art_id = artifact_id(set_name, slot, level, m_prop, m_val, subs, roll_ids)
+            art_id = artifact_id(set_id, slot, level, m_prop, m_val, subs, roll_ids)
 
             art_obj = {
                 "id": art_id,
+                "setId": set_id,
                 "set": set_name,
                 "slot": slot,
                 "rarity": rarity,
@@ -239,6 +290,8 @@ def merge_db(db: dict, showcase: list[dict], new_arts: list[dict]) -> int:
             added += 1
         else:
             existing = db["artifacts"][art["id"]]
+            existing["set"] = art["set"]
+            existing["setId"] = art["setId"]
             existing["holder"] = art["holder"]
             existing["lastSeen"] = art["lastSeen"]
 
