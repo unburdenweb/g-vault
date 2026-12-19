@@ -1,0 +1,3224 @@
+{
+  "uid": "703458155",
+  "artifacts": {
+    "32da8548a62e": {
+      "id": "32da8548a62e",
+      "set": "UI_RelicIcon_15044_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "ATK 16",
+        "CR 5.4%",
+        "CD 19.4%",
+        "HP% 8.7%"
+      ],
+      "subsRaw": {
+        "ATK": 16.0,
+        "CR": 5.4,
+        "CD": 19.4,
+        "HP%": 8.7
+      },
+      "cv": 30.2,
+      "rolls": 8,
+      "holder": "Venti",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "37885e313c66": {
+      "id": "37885e313c66",
+      "set": "UI_RelicIcon_15044_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "DEF 39",
+        "CR 9.7%",
+        "ER 11.0%",
+        "CD 13.2%"
+      ],
+      "subsRaw": {
+        "DEF": 39.0,
+        "CR": 9.7,
+        "ER": 11.0,
+        "CD": 13.2
+      },
+      "cv": 32.6,
+      "rolls": 9,
+      "holder": "Venti",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "fe5b24b6bd9f": {
+      "id": "fe5b24b6bd9f",
+      "set": "UI_RelicIcon_15002_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "HP% 9.9%",
+        "CR 9.3%",
+        "CD 7.8%",
+        "DEF% 13.9%"
+      ],
+      "subsRaw": {
+        "HP%": 9.9,
+        "CR": 9.3,
+        "CD": 7.8,
+        "DEF%": 13.9
+      },
+      "cv": 26.4,
+      "rolls": 8,
+      "holder": "Venti",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "782ef3a4bf89": {
+      "id": "782ef3a4bf89",
+      "set": "UI_RelicIcon_15044_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "Anemo% 46.6%",
+      "mainKey": "Anemo%",
+      "subs": [
+        "CR 6.6%",
+        "CD 22.5%",
+        "ATK 19",
+        "HP 508"
+      ],
+      "subsRaw": {
+        "CR": 6.6,
+        "CD": 22.5,
+        "ATK": 19.0,
+        "HP": 508.0
+      },
+      "cv": 35.7,
+      "rolls": 8,
+      "holder": "Venti",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "a31cb5467b02": {
+      "id": "a31cb5467b02",
+      "set": "UI_RelicIcon_15044_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "ATK% 5.8%",
+        "EM 65",
+        "ATK 51",
+        "CD 11.7%"
+      ],
+      "subsRaw": {
+        "ATK%": 5.8,
+        "EM": 65.0,
+        "ATK": 51.0,
+        "CD": 11.7
+      },
+      "cv": 11.7,
+      "rolls": 9,
+      "holder": "Venti",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "6f11b2a2471d": {
+      "id": "6f11b2a2471d",
+      "set": "Golden Troupe",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "DEF 23",
+        "CD 17.9%",
+        "HP% 14.0%",
+        "CR 3.1%"
+      ],
+      "subsRaw": {
+        "DEF": 23.0,
+        "CD": 17.9,
+        "HP%": 14.0,
+        "CR": 3.1
+      },
+      "cv": 24.1,
+      "rolls": 8,
+      "holder": "Zhongli",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "6f4858f64112": {
+      "id": "6f4858f64112",
+      "set": "UI_RelicIcon_15019_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "HP% 9.3%",
+        "ER 24.6%",
+        "DEF% 6.6%",
+        "ATK% 5.3%"
+      ],
+      "subsRaw": {
+        "HP%": 9.3,
+        "ER": 24.6,
+        "DEF%": 6.6,
+        "ATK%": 5.3
+      },
+      "cv": 0.0,
+      "rolls": 8,
+      "holder": "Zhongli",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "eaf50b6e55aa": {
+      "id": "eaf50b6e55aa",
+      "set": "UI_RelicIcon_15020_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ER 51.8%",
+      "mainKey": "ER",
+      "subs": [
+        "CR 10.1%",
+        "CD 7.8%",
+        "ATK 74",
+        "HP% 5.8%"
+      ],
+      "subsRaw": {
+        "CR": 10.1,
+        "CD": 7.8,
+        "ATK": 74.0,
+        "HP%": 5.8
+      },
+      "cv": 28.0,
+      "rolls": 9,
+      "holder": "Zhongli",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "bab27bab4c3d": {
+      "id": "bab27bab4c3d",
+      "set": "UI_RelicIcon_15017_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "CD 13.2%",
+        "CR 7.0%",
+        "ATK% 10.5%",
+        "DEF% 12.4%"
+      ],
+      "subsRaw": {
+        "CD": 13.2,
+        "CR": 7.0,
+        "ATK%": 10.5,
+        "DEF%": 12.4
+      },
+      "cv": 27.2,
+      "rolls": 8,
+      "holder": "Zhongli",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "928a8a65e6ac": {
+      "id": "928a8a65e6ac",
+      "set": "UI_RelicIcon_15017_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "CR 8.6%",
+        "ER 18.8%",
+        "ATK 18",
+        "CD 7.8%"
+      ],
+      "subsRaw": {
+        "CR": 8.6,
+        "ER": 18.8,
+        "ATK": 18.0,
+        "CD": 7.8
+      },
+      "cv": 25.0,
+      "rolls": 8,
+      "holder": "Zhongli",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "0e1b25479bb1": {
+      "id": "0e1b25479bb1",
+      "set": "UI_RelicIcon_15020_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "CR 20.2%",
+        "ATK% 5.8%",
+        "CD 6.2%",
+        "ER 4.5%"
+      ],
+      "subsRaw": {
+        "CR": 20.2,
+        "ATK%": 5.8,
+        "CD": 6.2,
+        "ER": 4.5
+      },
+      "cv": 46.6,
+      "rolls": 9,
+      "holder": "Raiden Shogun",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "9dcb7527c766": {
+      "id": "9dcb7527c766",
+      "set": "UI_RelicIcon_15020_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CD 29.5%",
+        "CR 6.2%",
+        "ER 10.4%",
+        "ATK% 5.3%"
+      ],
+      "subsRaw": {
+        "CD": 29.5,
+        "CR": 6.2,
+        "ER": 10.4,
+        "ATK%": 5.3
+      },
+      "cv": 41.9,
+      "rolls": 9,
+      "holder": "Raiden Shogun",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "63738ffcf77b": {
+      "id": "63738ffcf77b",
+      "set": "UI_RelicIcon_15020_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "CD 18.7%",
+        "ER 4.5%",
+        "CR 13.6%",
+        "EM 16"
+      ],
+      "subsRaw": {
+        "CD": 18.7,
+        "ER": 4.5,
+        "CR": 13.6,
+        "EM": 16.0
+      },
+      "cv": 45.9,
+      "rolls": 9,
+      "holder": "Raiden Shogun",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "ea4c8a88875a": {
+      "id": "ea4c8a88875a",
+      "set": "UI_RelicIcon_15019_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "CD 21.8%",
+        "ER 5.8%",
+        "DEF 46",
+        "CR 9.7%"
+      ],
+      "subsRaw": {
+        "CD": 21.8,
+        "ER": 5.8,
+        "DEF": 46.0,
+        "CR": 9.7
+      },
+      "cv": 41.2,
+      "rolls": 9,
+      "holder": "Raiden Shogun",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "883fb9509f50": {
+      "id": "883fb9509f50",
+      "set": "UI_RelicIcon_15019_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "DEF% 5.8%",
+        "CD 36.5%",
+        "HP 299",
+        "ER 5.8%"
+      ],
+      "subsRaw": {
+        "DEF%": 5.8,
+        "CD": 36.5,
+        "HP": 299.0,
+        "ER": 5.8
+      },
+      "cv": 36.5,
+      "rolls": 8,
+      "holder": "Raiden Shogun",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "80dc7d05a101": {
+      "id": "80dc7d05a101",
+      "set": "UI_RelicIcon_15025_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "CR 6.6%",
+        "CD 14.0%",
+        "DEF% 7.3%",
+        "HP% 15.2%"
+      ],
+      "subsRaw": {
+        "CR": 6.6,
+        "CD": 14.0,
+        "DEF%": 7.3,
+        "HP%": 15.2
+      },
+      "cv": 27.2,
+      "rolls": 8,
+      "holder": "Nahida",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "bbf825449864": {
+      "id": "bbf825449864",
+      "set": "UI_RelicIcon_15025_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CR 10.1%",
+        "CD 18.7%",
+        "DEF 23",
+        "ER 6.5%"
+      ],
+      "subsRaw": {
+        "CR": 10.1,
+        "CD": 18.7,
+        "DEF": 23.0,
+        "ER": 6.5
+      },
+      "cv": 38.9,
+      "rolls": 8,
+      "holder": "Nahida",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b2215043be97": {
+      "id": "b2215043be97",
+      "set": "UI_RelicIcon_15025_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "EM 187",
+      "mainKey": "EM",
+      "subs": [
+        "DEF% 12.4%",
+        "ATK 35",
+        "ER 11.0%",
+        "ATK% 10.5%"
+      ],
+      "subsRaw": {
+        "DEF%": 12.4,
+        "ATK": 35.0,
+        "ER": 11.0,
+        "ATK%": 10.5
+      },
+      "cv": 0.0,
+      "rolls": 8,
+      "holder": "Nahida",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "ba2c055a9cdb": {
+      "id": "ba2c055a9cdb",
+      "set": "UI_RelicIcon_15025_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "Dendro% 46.6%",
+      "mainKey": "Dendro%",
+      "subs": [
+        "CR 10.9%",
+        "HP% 10.5%",
+        "EM 23",
+        "ATK% 11.1%"
+      ],
+      "subsRaw": {
+        "CR": 10.9,
+        "HP%": 10.5,
+        "EM": 23.0,
+        "ATK%": 11.1
+      },
+      "cv": 21.8,
+      "rolls": 8,
+      "holder": "Nahida",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "65af75b3dfe3": {
+      "id": "65af75b3dfe3",
+      "set": "Gladiator's Finale",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "HP% 4.7%",
+        "DEF% 27.7%",
+        "CD 21.0%",
+        "EM 23"
+      ],
+      "subsRaw": {
+        "HP%": 4.7,
+        "DEF%": 27.7,
+        "CD": 21.0,
+        "EM": 23.0
+      },
+      "cv": 21.0,
+      "rolls": 9,
+      "holder": "Nahida",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "f297c25ac0a8": {
+      "id": "f297c25ac0a8",
+      "set": "UI_RelicIcon_15020_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "CR 5.8%",
+        "DEF% 5.1%",
+        "CD 35.0%",
+        "ATK 14"
+      ],
+      "subsRaw": {
+        "CR": 5.8,
+        "DEF%": 5.1,
+        "CD": 35.0,
+        "ATK": 14.0
+      },
+      "cv": 46.6,
+      "rolls": 9,
+      "holder": "Furina",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "ec430f7e7367": {
+      "id": "ec430f7e7367",
+      "set": "Golden Troupe",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "EM 23",
+        "CD 21.8%",
+        "ATK% 5.3%",
+        "CR 11.3%"
+      ],
+      "subsRaw": {
+        "EM": 23.0,
+        "CD": 21.8,
+        "ATK%": 5.3,
+        "CR": 11.3
+      },
+      "cv": 44.4,
+      "rolls": 8,
+      "holder": "Furina",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "a555f1794201": {
+      "id": "a555f1794201",
+      "set": "Golden Troupe",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ER 51.8%",
+      "mainKey": "ER",
+      "subs": [
+        "HP% 14.6%",
+        "DEF 21",
+        "CD 18.7%",
+        "CR 6.6%"
+      ],
+      "subsRaw": {
+        "HP%": 14.6,
+        "DEF": 21.0,
+        "CD": 18.7,
+        "CR": 6.6
+      },
+      "cv": 31.9,
+      "rolls": 9,
+      "holder": "Furina",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b1d68c9b8517": {
+      "id": "b1d68c9b8517",
+      "set": "Golden Troupe",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "Hydro% 46.6%",
+      "mainKey": "Hydro%",
+      "subs": [
+        "DEF% 5.8%",
+        "CD 10.9%",
+        "CR 9.7%",
+        "HP% 15.7%"
+      ],
+      "subsRaw": {
+        "DEF%": 5.8,
+        "CD": 10.9,
+        "CR": 9.7,
+        "HP%": 15.7
+      },
+      "cv": 30.3,
+      "rolls": 9,
+      "holder": "Furina",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "0e674153fc6c": {
+      "id": "0e674153fc6c",
+      "set": "Golden Troupe",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "CD 24.1%",
+        "DEF% 6.6%",
+        "ATK 18",
+        "ATK% 15.7%"
+      ],
+      "subsRaw": {
+        "CD": 24.1,
+        "DEF%": 6.6,
+        "ATK": 18.0,
+        "ATK%": 15.7
+      },
+      "cv": 24.1,
+      "rolls": 9,
+      "holder": "Furina",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "d9b8f76f887f": {
+      "id": "d9b8f76f887f",
+      "set": "UI_RelicIcon_15038_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "CD 7.0%",
+        "CR 13.6%",
+        "ATK% 4.1%",
+        "DEF 39"
+      ],
+      "subsRaw": {
+        "CD": 7.0,
+        "CR": 13.6,
+        "ATK%": 4.1,
+        "DEF": 39.0
+      },
+      "cv": 34.2,
+      "rolls": 8,
+      "holder": "Mavuika",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "124b6bfa1579": {
+      "id": "124b6bfa1579",
+      "set": "UI_RelicIcon_15038_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CR 3.9%",
+        "HP 538",
+        "EM 23",
+        "CD 29.5%"
+      ],
+      "subsRaw": {
+        "CR": 3.9,
+        "HP": 538.0,
+        "EM": 23.0,
+        "CD": 29.5
+      },
+      "cv": 37.3,
+      "rolls": 8,
+      "holder": "Mavuika",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "e30c323906e3": {
+      "id": "e30c323906e3",
+      "set": "UI_RelicIcon_15038_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "EM 187",
+      "mainKey": "EM",
+      "subs": [
+        "CR 6.2%",
+        "CD 20.2%",
+        "HP 478",
+        "ATK% 9.3%"
+      ],
+      "subsRaw": {
+        "CR": 6.2,
+        "CD": 20.2,
+        "HP": 478.0,
+        "ATK%": 9.3
+      },
+      "cv": 32.6,
+      "rolls": 9,
+      "holder": "Mavuika",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "2ea80762f3b5": {
+      "id": "2ea80762f3b5",
+      "set": "UI_RelicIcon_15020_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "Pyro% 46.6%",
+      "mainKey": "Pyro%",
+      "subs": [
+        "EM 42",
+        "HP% 4.7%",
+        "CD 28.0%",
+        "CR 5.8%"
+      ],
+      "subsRaw": {
+        "EM": 42.0,
+        "HP%": 4.7,
+        "CD": 28.0,
+        "CR": 5.8
+      },
+      "cv": 39.6,
+      "rolls": 9,
+      "holder": "Mavuika",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "9c5873a5be8f": {
+      "id": "9c5873a5be8f",
+      "set": "UI_RelicIcon_15038_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CD 62.2%",
+      "mainKey": "CD",
+      "subs": [
+        "DEF% 13.1%",
+        "ER 4.5%",
+        "CR 13.2%",
+        "DEF 42"
+      ],
+      "subsRaw": {
+        "DEF%": 13.1,
+        "ER": 4.5,
+        "CR": 13.2,
+        "DEF": 42.0
+      },
+      "cv": 26.4,
+      "rolls": 9,
+      "holder": "Mavuika",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "d558f522599d": {
+      "id": "d558f522599d",
+      "set": "UI_RelicIcon_15042_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "HP% 9.9%",
+        "DEF% 13.1%",
+        "CR 10.1%",
+        "CD 14.0%"
+      ],
+      "subsRaw": {
+        "HP%": 9.9,
+        "DEF%": 13.1,
+        "CR": 10.1,
+        "CD": 14.0
+      },
+      "cv": 34.2,
+      "rolls": 9,
+      "holder": "ID:10000125",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "c3dbb35ebb10": {
+      "id": "c3dbb35ebb10",
+      "set": "UI_RelicIcon_15042_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CR 10.1%",
+        "CD 7.0%",
+        "HP 687",
+        "DEF 39"
+      ],
+      "subsRaw": {
+        "CR": 10.1,
+        "CD": 7.0,
+        "HP": 687.0,
+        "DEF": 39.0
+      },
+      "cv": 27.2,
+      "rolls": 9,
+      "holder": "ID:10000125",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b0e9b9ffc864": {
+      "id": "b0e9b9ffc864",
+      "set": "UI_RelicIcon_15042_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "CD 22.5%",
+        "DEF 23",
+        "ATK 51",
+        "CR 3.1%"
+      ],
+      "subsRaw": {
+        "CD": 22.5,
+        "DEF": 23.0,
+        "ATK": 51.0,
+        "CR": 3.1
+      },
+      "cv": 28.7,
+      "rolls": 8,
+      "holder": "ID:10000125",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "52f5ad349f6d": {
+      "id": "52f5ad349f6d",
+      "set": "UI_RelicIcon_15020_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "HP 269",
+        "DEF% 11.7%",
+        "CD 28.7%",
+        "CR 6.2%"
+      ],
+      "subsRaw": {
+        "HP": 269.0,
+        "DEF%": 11.7,
+        "CD": 28.7,
+        "CR": 6.2
+      },
+      "cv": 41.1,
+      "rolls": 9,
+      "holder": "ID:10000125",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b82865de89d6": {
+      "id": "b82865de89d6",
+      "set": "UI_RelicIcon_15042_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "CD 27.2%",
+        "ER 5.8%",
+        "ATK 16",
+        "DEF 32"
+      ],
+      "subsRaw": {
+        "CD": 27.2,
+        "ER": 5.8,
+        "ATK": 16.0,
+        "DEF": 32.0
+      },
+      "cv": 27.2,
+      "rolls": 8,
+      "holder": "ID:10000125",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b57d8cd75f5a": {
+      "id": "b57d8cd75f5a",
+      "set": "UI_RelicIcon_15046_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "ATK 29",
+        "ATK% 4.7%",
+        "CR 16.3%",
+        "CD 7.8%"
+      ],
+      "subsRaw": {
+        "ATK": 29.0,
+        "ATK%": 4.7,
+        "CR": 16.3,
+        "CD": 7.8
+      },
+      "cv": 40.4,
+      "rolls": 9,
+      "holder": "ID:10000149",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "49c09ae2cf73": {
+      "id": "49c09ae2cf73",
+      "set": "UI_RelicIcon_15046_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CD 14.0%",
+        "CR 10.1%",
+        "DEF 44",
+        "EM 40"
+      ],
+      "subsRaw": {
+        "CD": 14.0,
+        "CR": 10.1,
+        "DEF": 44.0,
+        "EM": 40.0
+      },
+      "cv": 34.2,
+      "rolls": 9,
+      "holder": "ID:10000149",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "123c4415a401": {
+      "id": "123c4415a401",
+      "set": "UI_RelicIcon_15046_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "CR 3.9%",
+        "CD 18.7%",
+        "EM 56",
+        "HP 209"
+      ],
+      "subsRaw": {
+        "CR": 3.9,
+        "CD": 18.7,
+        "EM": 56.0,
+        "HP": 209.0
+      },
+      "cv": 26.5,
+      "rolls": 8,
+      "holder": "ID:10000149",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "bd8ac03620e4": {
+      "id": "bd8ac03620e4",
+      "set": "UI_RelicIcon_15020_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "CR 10.9%",
+        "ATK 14",
+        "HP% 4.7%",
+        "CD 28.8%"
+      ],
+      "subsRaw": {
+        "CR": 10.9,
+        "ATK": 14.0,
+        "HP%": 4.7,
+        "CD": 28.8
+      },
+      "cv": 50.6,
+      "rolls": 9,
+      "holder": "ID:10000149",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "015852ca373e": {
+      "id": "015852ca373e",
+      "set": "UI_RelicIcon_15046_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "ATK% 4.7%",
+        "CD 19.4%",
+        "EM 42",
+        "HP% 10.5%"
+      ],
+      "subsRaw": {
+        "ATK%": 4.7,
+        "CD": 19.4,
+        "EM": 42.0,
+        "HP%": 10.5
+      },
+      "cv": 19.4,
+      "rolls": 8,
+      "holder": "ID:10000149",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "e2086e90111d": {
+      "id": "e2086e90111d",
+      "set": "UI_RelicIcon_15048_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "ER 21.4%",
+        "CD 14.0%",
+        "CR 3.1%",
+        "ATK 16"
+      ],
+      "subsRaw": {
+        "ER": 21.4,
+        "CD": 14.0,
+        "CR": 3.1,
+        "ATK": 16.0
+      },
+      "cv": 20.2,
+      "rolls": 8,
+      "holder": "ID:10000148",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "be2591ebecf9": {
+      "id": "be2591ebecf9",
+      "set": "UI_RelicIcon_15048_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CR 10.5%",
+        "DEF 16",
+        "ATK% 16.9%",
+        "CD 5.4%"
+      ],
+      "subsRaw": {
+        "CR": 10.5,
+        "DEF": 16.0,
+        "ATK%": 16.9,
+        "CD": 5.4
+      },
+      "cv": 26.4,
+      "rolls": 8,
+      "holder": "ID:10000148",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b8ef0ee6d71a": {
+      "id": "b8ef0ee6d71a",
+      "set": "UI_RelicIcon_15020_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "CR 7.0%",
+        "CD 21.0%",
+        "ER 16.8%",
+        "HP 239"
+      ],
+      "subsRaw": {
+        "CR": 7.0,
+        "CD": 21.0,
+        "ER": 16.8,
+        "HP": 239.0
+      },
+      "cv": 35.0,
+      "rolls": 9,
+      "holder": "ID:10000148",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "4cf550fb33e4": {
+      "id": "4cf550fb33e4",
+      "set": "UI_RelicIcon_15048_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "CR 3.9%",
+        "CD 19.4%",
+        "EM 58",
+        "HP% 11.1%"
+      ],
+      "subsRaw": {
+        "CR": 3.9,
+        "CD": 19.4,
+        "EM": 58.0,
+        "HP%": 11.1
+      },
+      "cv": 27.2,
+      "rolls": 9,
+      "holder": "ID:10000148",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "22eca06feb20": {
+      "id": "22eca06feb20",
+      "set": "UI_RelicIcon_15048_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "ER 12.3%",
+        "DEF% 12.4%",
+        "ATK 33",
+        "CD 20.2%"
+      ],
+      "subsRaw": {
+        "ER": 12.3,
+        "DEF%": 12.4,
+        "ATK": 33.0,
+        "CD": 20.2
+      },
+      "cv": 20.2,
+      "rolls": 9,
+      "holder": "ID:10000148",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "9a0d8775a969": {
+      "id": "9a0d8775a969",
+      "set": "UI_RelicIcon_15002_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "DEF% 5.8%",
+        "ER 14.9%",
+        "EM 54",
+        "CD 14.8%"
+      ],
+      "subsRaw": {
+        "DEF%": 5.8,
+        "ER": 14.9,
+        "EM": 54.0,
+        "CD": 14.8
+      },
+      "cv": 14.8,
+      "rolls": 9,
+      "holder": "Sucrose",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "89c9b0fe15a7": {
+      "id": "89c9b0fe15a7",
+      "set": "UI_RelicIcon_15020_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "ATK% 4.7%",
+        "EM 82",
+        "CR 3.5%",
+        "ER 17.5%"
+      ],
+      "subsRaw": {
+        "ATK%": 4.7,
+        "EM": 82.0,
+        "CR": 3.5,
+        "ER": 17.5
+      },
+      "cv": 7.0,
+      "rolls": 9,
+      "holder": "Sucrose",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "139deb40c4ad": {
+      "id": "139deb40c4ad",
+      "set": "UI_RelicIcon_15002_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "EM 187",
+      "mainKey": "EM",
+      "subs": [
+        "ER 17.5%",
+        "ATK 35",
+        "DEF% 16.0%",
+        "HP 269"
+      ],
+      "subsRaw": {
+        "ER": 17.5,
+        "ATK": 35.0,
+        "DEF%": 16.0,
+        "HP": 269.0
+      },
+      "cv": 0.0,
+      "rolls": 9,
+      "holder": "Sucrose",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "9edba7e707b1": {
+      "id": "9edba7e707b1",
+      "set": "UI_RelicIcon_15002_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "EM 187",
+      "mainKey": "EM",
+      "subs": [
+        "HP 717",
+        "ATK% 8.7%",
+        "DEF% 5.1%",
+        "DEF 32"
+      ],
+      "subsRaw": {
+        "HP": 717.0,
+        "ATK%": 8.7,
+        "DEF%": 5.1,
+        "DEF": 32.0
+      },
+      "cv": 0.0,
+      "rolls": 8,
+      "holder": "Sucrose",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "807017d0366d": {
+      "id": "807017d0366d",
+      "set": "UI_RelicIcon_15002_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "EM 187",
+      "mainKey": "EM",
+      "subs": [
+        "ATK 19",
+        "HP 1076",
+        "ATK% 15.2%",
+        "CR 2.7%"
+      ],
+      "subsRaw": {
+        "ATK": 19.0,
+        "HP": 1076.0,
+        "ATK%": 15.2,
+        "CR": 2.7
+      },
+      "cv": 5.4,
+      "rolls": 9,
+      "holder": "Sucrose",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "df96bdead627": {
+      "id": "df96bdead627",
+      "set": "UI_RelicIcon_15019_4",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "CD 21.0%",
+        "ER 11.0%",
+        "CR 7.4%",
+        "EM 23"
+      ],
+      "subsRaw": {
+        "CD": 21.0,
+        "ER": 11.0,
+        "CR": 7.4,
+        "EM": 23.0
+      },
+      "cv": 35.8,
+      "rolls": 8,
+      "holder": "Diona",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "5dfda50115d3": {
+      "id": "5dfda50115d3",
+      "set": "UI_RelicIcon_15043_2",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "CR 2.7%",
+        "ER 23.3%",
+        "CD 14.0%",
+        "HP% 5.8%"
+      ],
+      "subsRaw": {
+        "CR": 2.7,
+        "ER": 23.3,
+        "CD": 14.0,
+        "HP%": 5.8
+      },
+      "cv": 19.4,
+      "rolls": 8,
+      "holder": "Diona",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "095c690f9d65": {
+      "id": "095c690f9d65",
+      "set": "UI_RelicIcon_15020_5",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "ER 16.8%",
+        "CR 9.3%",
+        "ATK 14",
+        "CD 7.8%"
+      ],
+      "subsRaw": {
+        "ER": 16.8,
+        "CR": 9.3,
+        "ATK": 14.0,
+        "CD": 7.8
+      },
+      "cv": 26.4,
+      "rolls": 8,
+      "holder": "Diona",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "b80107e55fb8": {
+      "id": "b80107e55fb8",
+      "set": "UI_RelicIcon_15020_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "CR 9.3%",
+        "EM 42",
+        "ATK 16",
+        "CD 18.7%"
+      ],
+      "subsRaw": {
+        "CR": 9.3,
+        "EM": 42.0,
+        "ATK": 16.0,
+        "CD": 18.7
+      },
+      "cv": 37.3,
+      "rolls": 9,
+      "holder": "Diona",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "ec6f38910342": {
+      "id": "ec6f38910342",
+      "set": "UI_RelicIcon_15019_3",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP% 46.6%",
+      "mainKey": "HP%",
+      "subs": [
+        "CR 7.4%",
+        "HP 209",
+        "ATK 29",
+        "CD 25.6%"
+      ],
+      "subsRaw": {
+        "CR": 7.4,
+        "HP": 209.0,
+        "ATK": 29.0,
+        "CD": 25.6
+      },
+      "cv": 40.4,
+      "rolls": 9,
+      "holder": "Diona",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "f814fbe9fa42": {
+      "id": "f814fbe9fa42",
+      "set": "Wanderer's Troupe",
+      "slot": "Flower",
+      "rarity": 5,
+      "level": 20,
+      "main": "HP 4780",
+      "mainKey": "HP",
+      "subs": [
+        "DEF% 13.9%",
+        "CR 10.1%",
+        "CD 12.4%",
+        "EM 23"
+      ],
+      "subsRaw": {
+        "DEF%": 13.9,
+        "CR": 10.1,
+        "CD": 12.4,
+        "EM": 23.0
+      },
+      "cv": 32.6,
+      "rolls": 8,
+      "holder": "Tighnari",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "683484ff5343": {
+      "id": "683484ff5343",
+      "set": "Wanderer's Troupe",
+      "slot": "Plume",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK 311",
+      "mainKey": "ATK",
+      "subs": [
+        "ER 17.5%",
+        "CR 7.4%",
+        "CD 21.0%",
+        "HP 269"
+      ],
+      "subsRaw": {
+        "ER": 17.5,
+        "CR": 7.4,
+        "CD": 21.0,
+        "HP": 269.0
+      },
+      "cv": 35.8,
+      "rolls": 9,
+      "holder": "Tighnari",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "6b21032daf74": {
+      "id": "6b21032daf74",
+      "set": "Wanderer's Troupe",
+      "slot": "Sands",
+      "rarity": 5,
+      "level": 20,
+      "main": "ATK% 46.6%",
+      "mainKey": "ATK%",
+      "subs": [
+        "ER 10.4%",
+        "DEF% 12.4%",
+        "EM 19",
+        "CR 12.8%"
+      ],
+      "subsRaw": {
+        "ER": 10.4,
+        "DEF%": 12.4,
+        "EM": 19.0,
+        "CR": 12.8
+      },
+      "cv": 25.6,
+      "rolls": 9,
+      "holder": "Tighnari",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "5aad741c87c3": {
+      "id": "5aad741c87c3",
+      "set": "UI_RelicIcon_15019_1",
+      "slot": "Goblet",
+      "rarity": 5,
+      "level": 20,
+      "main": "Dendro% 46.6%",
+      "mainKey": "Dendro%",
+      "subs": [
+        "DEF 16",
+        "EM 70",
+        "CD 18.7%",
+        "CR 3.9%"
+      ],
+      "subsRaw": {
+        "DEF": 16.0,
+        "EM": 70.0,
+        "CD": 18.7,
+        "CR": 3.9
+      },
+      "cv": 26.5,
+      "rolls": 8,
+      "holder": "Tighnari",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    },
+    "cb5e34ab22d7": {
+      "id": "cb5e34ab22d7",
+      "set": "Wanderer's Troupe",
+      "slot": "Circlet",
+      "rarity": 5,
+      "level": 20,
+      "main": "CR 31.1%",
+      "mainKey": "CR",
+      "subs": [
+        "ER 9.7%",
+        "EM 75",
+        "CD 13.2%",
+        "DEF 21"
+      ],
+      "subsRaw": {
+        "ER": 9.7,
+        "EM": 75.0,
+        "CD": 13.2,
+        "DEF": 21.0
+      },
+      "cv": 13.2,
+      "rolls": 9,
+      "holder": "Tighnari",
+      "lastSeen": "2026-12-19 06:54 UTC",
+      "firstSeen": "2026-12-19 06:54 UTC"
+    }
+  },
+  "showcase": [
+    {
+      "name": "Venti",
+      "level": "90",
+      "cons": 1,
+      "weapon": "Amos' Bow R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "32da8548a62e",
+          "set": "UI_RelicIcon_15044_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "ATK 16",
+            "CR 5.4%",
+            "CD 19.4%",
+            "HP% 8.7%"
+          ],
+          "subsRaw": {
+            "ATK": 16.0,
+            "CR": 5.4,
+            "CD": 19.4,
+            "HP%": 8.7
+          },
+          "cv": 30.2,
+          "rolls": 8,
+          "holder": "Venti",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "37885e313c66",
+          "set": "UI_RelicIcon_15044_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "DEF 39",
+            "CR 9.7%",
+            "ER 11.0%",
+            "CD 13.2%"
+          ],
+          "subsRaw": {
+            "DEF": 39.0,
+            "CR": 9.7,
+            "ER": 11.0,
+            "CD": 13.2
+          },
+          "cv": 32.6,
+          "rolls": 9,
+          "holder": "Venti",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "fe5b24b6bd9f",
+          "set": "UI_RelicIcon_15002_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "HP% 9.9%",
+            "CR 9.3%",
+            "CD 7.8%",
+            "DEF% 13.9%"
+          ],
+          "subsRaw": {
+            "HP%": 9.9,
+            "CR": 9.3,
+            "CD": 7.8,
+            "DEF%": 13.9
+          },
+          "cv": 26.4,
+          "rolls": 8,
+          "holder": "Venti",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "782ef3a4bf89",
+          "set": "UI_RelicIcon_15044_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "Anemo% 46.6%",
+          "mainKey": "Anemo%",
+          "subs": [
+            "CR 6.6%",
+            "CD 22.5%",
+            "ATK 19",
+            "HP 508"
+          ],
+          "subsRaw": {
+            "CR": 6.6,
+            "CD": 22.5,
+            "ATK": 19.0,
+            "HP": 508.0
+          },
+          "cv": 35.7,
+          "rolls": 8,
+          "holder": "Venti",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "a31cb5467b02",
+          "set": "UI_RelicIcon_15044_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "ATK% 5.8%",
+            "EM 65",
+            "ATK 51",
+            "CD 11.7%"
+          ],
+          "subsRaw": {
+            "ATK%": 5.8,
+            "EM": 65.0,
+            "ATK": 51.0,
+            "CD": 11.7
+          },
+          "cv": 11.7,
+          "rolls": 9,
+          "holder": "Venti",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Zhongli",
+      "level": "90",
+      "cons": 2,
+      "weapon": "Primordial Jade Winged-Spear R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "6f11b2a2471d",
+          "set": "Golden Troupe",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "DEF 23",
+            "CD 17.9%",
+            "HP% 14.0%",
+            "CR 3.1%"
+          ],
+          "subsRaw": {
+            "DEF": 23.0,
+            "CD": 17.9,
+            "HP%": 14.0,
+            "CR": 3.1
+          },
+          "cv": 24.1,
+          "rolls": 8,
+          "holder": "Zhongli",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "6f4858f64112",
+          "set": "UI_RelicIcon_15019_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "HP% 9.3%",
+            "ER 24.6%",
+            "DEF% 6.6%",
+            "ATK% 5.3%"
+          ],
+          "subsRaw": {
+            "HP%": 9.3,
+            "ER": 24.6,
+            "DEF%": 6.6,
+            "ATK%": 5.3
+          },
+          "cv": 0.0,
+          "rolls": 8,
+          "holder": "Zhongli",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "eaf50b6e55aa",
+          "set": "UI_RelicIcon_15020_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ER 51.8%",
+          "mainKey": "ER",
+          "subs": [
+            "CR 10.1%",
+            "CD 7.8%",
+            "ATK 74",
+            "HP% 5.8%"
+          ],
+          "subsRaw": {
+            "CR": 10.1,
+            "CD": 7.8,
+            "ATK": 74.0,
+            "HP%": 5.8
+          },
+          "cv": 28.0,
+          "rolls": 9,
+          "holder": "Zhongli",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "bab27bab4c3d",
+          "set": "UI_RelicIcon_15017_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "CD 13.2%",
+            "CR 7.0%",
+            "ATK% 10.5%",
+            "DEF% 12.4%"
+          ],
+          "subsRaw": {
+            "CD": 13.2,
+            "CR": 7.0,
+            "ATK%": 10.5,
+            "DEF%": 12.4
+          },
+          "cv": 27.2,
+          "rolls": 8,
+          "holder": "Zhongli",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "928a8a65e6ac",
+          "set": "UI_RelicIcon_15017_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "CR 8.6%",
+            "ER 18.8%",
+            "ATK 18",
+            "CD 7.8%"
+          ],
+          "subsRaw": {
+            "CR": 8.6,
+            "ER": 18.8,
+            "ATK": 18.0,
+            "CD": 7.8
+          },
+          "cv": 25.0,
+          "rolls": 8,
+          "holder": "Zhongli",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Raiden Shogun",
+      "level": "90",
+      "cons": 3,
+      "weapon": "Engulfing Lightning R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "0e1b25479bb1",
+          "set": "UI_RelicIcon_15020_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "CR 20.2%",
+            "ATK% 5.8%",
+            "CD 6.2%",
+            "ER 4.5%"
+          ],
+          "subsRaw": {
+            "CR": 20.2,
+            "ATK%": 5.8,
+            "CD": 6.2,
+            "ER": 4.5
+          },
+          "cv": 46.6,
+          "rolls": 9,
+          "holder": "Raiden Shogun",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "9dcb7527c766",
+          "set": "UI_RelicIcon_15020_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CD 29.5%",
+            "CR 6.2%",
+            "ER 10.4%",
+            "ATK% 5.3%"
+          ],
+          "subsRaw": {
+            "CD": 29.5,
+            "CR": 6.2,
+            "ER": 10.4,
+            "ATK%": 5.3
+          },
+          "cv": 41.9,
+          "rolls": 9,
+          "holder": "Raiden Shogun",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "63738ffcf77b",
+          "set": "UI_RelicIcon_15020_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "CD 18.7%",
+            "ER 4.5%",
+            "CR 13.6%",
+            "EM 16"
+          ],
+          "subsRaw": {
+            "CD": 18.7,
+            "ER": 4.5,
+            "CR": 13.6,
+            "EM": 16.0
+          },
+          "cv": 45.9,
+          "rolls": 9,
+          "holder": "Raiden Shogun",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "ea4c8a88875a",
+          "set": "UI_RelicIcon_15019_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "CD 21.8%",
+            "ER 5.8%",
+            "DEF 46",
+            "CR 9.7%"
+          ],
+          "subsRaw": {
+            "CD": 21.8,
+            "ER": 5.8,
+            "DEF": 46.0,
+            "CR": 9.7
+          },
+          "cv": 41.2,
+          "rolls": 9,
+          "holder": "Raiden Shogun",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "883fb9509f50",
+          "set": "UI_RelicIcon_15019_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "DEF% 5.8%",
+            "CD 36.5%",
+            "HP 299",
+            "ER 5.8%"
+          ],
+          "subsRaw": {
+            "DEF%": 5.8,
+            "CD": 36.5,
+            "HP": 299.0,
+            "ER": 5.8
+          },
+          "cv": 36.5,
+          "rolls": 8,
+          "holder": "Raiden Shogun",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Nahida",
+      "level": "90",
+      "cons": 2,
+      "weapon": "Etherlight Spindlelute R5 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "80dc7d05a101",
+          "set": "UI_RelicIcon_15025_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "CR 6.6%",
+            "CD 14.0%",
+            "DEF% 7.3%",
+            "HP% 15.2%"
+          ],
+          "subsRaw": {
+            "CR": 6.6,
+            "CD": 14.0,
+            "DEF%": 7.3,
+            "HP%": 15.2
+          },
+          "cv": 27.2,
+          "rolls": 8,
+          "holder": "Nahida",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "bbf825449864",
+          "set": "UI_RelicIcon_15025_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CR 10.1%",
+            "CD 18.7%",
+            "DEF 23",
+            "ER 6.5%"
+          ],
+          "subsRaw": {
+            "CR": 10.1,
+            "CD": 18.7,
+            "DEF": 23.0,
+            "ER": 6.5
+          },
+          "cv": 38.9,
+          "rolls": 8,
+          "holder": "Nahida",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "b2215043be97",
+          "set": "UI_RelicIcon_15025_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "EM 187",
+          "mainKey": "EM",
+          "subs": [
+            "DEF% 12.4%",
+            "ATK 35",
+            "ER 11.0%",
+            "ATK% 10.5%"
+          ],
+          "subsRaw": {
+            "DEF%": 12.4,
+            "ATK": 35.0,
+            "ER": 11.0,
+            "ATK%": 10.5
+          },
+          "cv": 0.0,
+          "rolls": 8,
+          "holder": "Nahida",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "ba2c055a9cdb",
+          "set": "UI_RelicIcon_15025_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "Dendro% 46.6%",
+          "mainKey": "Dendro%",
+          "subs": [
+            "CR 10.9%",
+            "HP% 10.5%",
+            "EM 23",
+            "ATK% 11.1%"
+          ],
+          "subsRaw": {
+            "CR": 10.9,
+            "HP%": 10.5,
+            "EM": 23.0,
+            "ATK%": 11.1
+          },
+          "cv": 21.8,
+          "rolls": 8,
+          "holder": "Nahida",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "65af75b3dfe3",
+          "set": "Gladiator's Finale",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "HP% 4.7%",
+            "DEF% 27.7%",
+            "CD 21.0%",
+            "EM 23"
+          ],
+          "subsRaw": {
+            "HP%": 4.7,
+            "DEF%": 27.7,
+            "CD": 21.0,
+            "EM": 23.0
+          },
+          "cv": 21.0,
+          "rolls": 9,
+          "holder": "Nahida",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Furina",
+      "level": "90",
+      "cons": 2,
+      "weapon": "UI_EquipIcon_Sword_Regalis R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "f297c25ac0a8",
+          "set": "UI_RelicIcon_15020_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "CR 5.8%",
+            "DEF% 5.1%",
+            "CD 35.0%",
+            "ATK 14"
+          ],
+          "subsRaw": {
+            "CR": 5.8,
+            "DEF%": 5.1,
+            "CD": 35.0,
+            "ATK": 14.0
+          },
+          "cv": 46.6,
+          "rolls": 9,
+          "holder": "Furina",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "ec430f7e7367",
+          "set": "Golden Troupe",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "EM 23",
+            "CD 21.8%",
+            "ATK% 5.3%",
+            "CR 11.3%"
+          ],
+          "subsRaw": {
+            "EM": 23.0,
+            "CD": 21.8,
+            "ATK%": 5.3,
+            "CR": 11.3
+          },
+          "cv": 44.4,
+          "rolls": 8,
+          "holder": "Furina",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "a555f1794201",
+          "set": "Golden Troupe",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ER 51.8%",
+          "mainKey": "ER",
+          "subs": [
+            "HP% 14.6%",
+            "DEF 21",
+            "CD 18.7%",
+            "CR 6.6%"
+          ],
+          "subsRaw": {
+            "HP%": 14.6,
+            "DEF": 21.0,
+            "CD": 18.7,
+            "CR": 6.6
+          },
+          "cv": 31.9,
+          "rolls": 9,
+          "holder": "Furina",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "b1d68c9b8517",
+          "set": "Golden Troupe",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "Hydro% 46.6%",
+          "mainKey": "Hydro%",
+          "subs": [
+            "DEF% 5.8%",
+            "CD 10.9%",
+            "CR 9.7%",
+            "HP% 15.7%"
+          ],
+          "subsRaw": {
+            "DEF%": 5.8,
+            "CD": 10.9,
+            "CR": 9.7,
+            "HP%": 15.7
+          },
+          "cv": 30.3,
+          "rolls": 9,
+          "holder": "Furina",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "0e674153fc6c",
+          "set": "Golden Troupe",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "CD 24.1%",
+            "DEF% 6.6%",
+            "ATK 18",
+            "ATK% 15.7%"
+          ],
+          "subsRaw": {
+            "CD": 24.1,
+            "DEF%": 6.6,
+            "ATK": 18.0,
+            "ATK%": 15.7
+          },
+          "cv": 24.1,
+          "rolls": 9,
+          "holder": "Furina",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Mavuika",
+      "level": "90",
+      "cons": 2,
+      "weapon": "A Thousand Blazing Suns R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "d9b8f76f887f",
+          "set": "UI_RelicIcon_15038_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "CD 7.0%",
+            "CR 13.6%",
+            "ATK% 4.1%",
+            "DEF 39"
+          ],
+          "subsRaw": {
+            "CD": 7.0,
+            "CR": 13.6,
+            "ATK%": 4.1,
+            "DEF": 39.0
+          },
+          "cv": 34.2,
+          "rolls": 8,
+          "holder": "Mavuika",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "124b6bfa1579",
+          "set": "UI_RelicIcon_15038_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CR 3.9%",
+            "HP 538",
+            "EM 23",
+            "CD 29.5%"
+          ],
+          "subsRaw": {
+            "CR": 3.9,
+            "HP": 538.0,
+            "EM": 23.0,
+            "CD": 29.5
+          },
+          "cv": 37.3,
+          "rolls": 8,
+          "holder": "Mavuika",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "e30c323906e3",
+          "set": "UI_RelicIcon_15038_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "EM 187",
+          "mainKey": "EM",
+          "subs": [
+            "CR 6.2%",
+            "CD 20.2%",
+            "HP 478",
+            "ATK% 9.3%"
+          ],
+          "subsRaw": {
+            "CR": 6.2,
+            "CD": 20.2,
+            "HP": 478.0,
+            "ATK%": 9.3
+          },
+          "cv": 32.6,
+          "rolls": 9,
+          "holder": "Mavuika",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "2ea80762f3b5",
+          "set": "UI_RelicIcon_15020_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "Pyro% 46.6%",
+          "mainKey": "Pyro%",
+          "subs": [
+            "EM 42",
+            "HP% 4.7%",
+            "CD 28.0%",
+            "CR 5.8%"
+          ],
+          "subsRaw": {
+            "EM": 42.0,
+            "HP%": 4.7,
+            "CD": 28.0,
+            "CR": 5.8
+          },
+          "cv": 39.6,
+          "rolls": 9,
+          "holder": "Mavuika",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "9c5873a5be8f",
+          "set": "UI_RelicIcon_15038_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CD 62.2%",
+          "mainKey": "CD",
+          "subs": [
+            "DEF% 13.1%",
+            "ER 4.5%",
+            "CR 13.2%",
+            "DEF 42"
+          ],
+          "subsRaw": {
+            "DEF%": 13.1,
+            "ER": 4.5,
+            "CR": 13.2,
+            "DEF": 42.0
+          },
+          "cv": 26.4,
+          "rolls": 9,
+          "holder": "Mavuika",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "ID:10000125",
+      "level": "90",
+      "cons": 2,
+      "weapon": "UI_EquipIcon_Catalyst_Brisingamen R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "d558f522599d",
+          "set": "UI_RelicIcon_15042_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "HP% 9.9%",
+            "DEF% 13.1%",
+            "CR 10.1%",
+            "CD 14.0%"
+          ],
+          "subsRaw": {
+            "HP%": 9.9,
+            "DEF%": 13.1,
+            "CR": 10.1,
+            "CD": 14.0
+          },
+          "cv": 34.2,
+          "rolls": 9,
+          "holder": "ID:10000125",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "c3dbb35ebb10",
+          "set": "UI_RelicIcon_15042_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CR 10.1%",
+            "CD 7.0%",
+            "HP 687",
+            "DEF 39"
+          ],
+          "subsRaw": {
+            "CR": 10.1,
+            "CD": 7.0,
+            "HP": 687.0,
+            "DEF": 39.0
+          },
+          "cv": 27.2,
+          "rolls": 9,
+          "holder": "ID:10000125",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "b0e9b9ffc864",
+          "set": "UI_RelicIcon_15042_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "CD 22.5%",
+            "DEF 23",
+            "ATK 51",
+            "CR 3.1%"
+          ],
+          "subsRaw": {
+            "CD": 22.5,
+            "DEF": 23.0,
+            "ATK": 51.0,
+            "CR": 3.1
+          },
+          "cv": 28.7,
+          "rolls": 8,
+          "holder": "ID:10000125",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "52f5ad349f6d",
+          "set": "UI_RelicIcon_15020_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "HP 269",
+            "DEF% 11.7%",
+            "CD 28.7%",
+            "CR 6.2%"
+          ],
+          "subsRaw": {
+            "HP": 269.0,
+            "DEF%": 11.7,
+            "CD": 28.7,
+            "CR": 6.2
+          },
+          "cv": 41.1,
+          "rolls": 9,
+          "holder": "ID:10000125",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "b82865de89d6",
+          "set": "UI_RelicIcon_15042_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "CD 27.2%",
+            "ER 5.8%",
+            "ATK 16",
+            "DEF 32"
+          ],
+          "subsRaw": {
+            "CD": 27.2,
+            "ER": 5.8,
+            "ATK": 16.0,
+            "DEF": 32.0
+          },
+          "cv": 27.2,
+          "rolls": 8,
+          "holder": "ID:10000125",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "ID:10000149",
+      "level": "89",
+      "cons": 0,
+      "weapon": "UI_EquipIcon_Bow_Narukami R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "b57d8cd75f5a",
+          "set": "UI_RelicIcon_15046_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "ATK 29",
+            "ATK% 4.7%",
+            "CR 16.3%",
+            "CD 7.8%"
+          ],
+          "subsRaw": {
+            "ATK": 29.0,
+            "ATK%": 4.7,
+            "CR": 16.3,
+            "CD": 7.8
+          },
+          "cv": 40.4,
+          "rolls": 9,
+          "holder": "ID:10000149",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "49c09ae2cf73",
+          "set": "UI_RelicIcon_15046_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CD 14.0%",
+            "CR 10.1%",
+            "DEF 44",
+            "EM 40"
+          ],
+          "subsRaw": {
+            "CD": 14.0,
+            "CR": 10.1,
+            "DEF": 44.0,
+            "EM": 40.0
+          },
+          "cv": 34.2,
+          "rolls": 9,
+          "holder": "ID:10000149",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "123c4415a401",
+          "set": "UI_RelicIcon_15046_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "CR 3.9%",
+            "CD 18.7%",
+            "EM 56",
+            "HP 209"
+          ],
+          "subsRaw": {
+            "CR": 3.9,
+            "CD": 18.7,
+            "EM": 56.0,
+            "HP": 209.0
+          },
+          "cv": 26.5,
+          "rolls": 8,
+          "holder": "ID:10000149",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "bd8ac03620e4",
+          "set": "UI_RelicIcon_15020_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "CR 10.9%",
+            "ATK 14",
+            "HP% 4.7%",
+            "CD 28.8%"
+          ],
+          "subsRaw": {
+            "CR": 10.9,
+            "ATK": 14.0,
+            "HP%": 4.7,
+            "CD": 28.8
+          },
+          "cv": 50.6,
+          "rolls": 9,
+          "holder": "ID:10000149",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "015852ca373e",
+          "set": "UI_RelicIcon_15046_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "ATK% 4.7%",
+            "CD 19.4%",
+            "EM 42",
+            "HP% 10.5%"
+          ],
+          "subsRaw": {
+            "ATK%": 4.7,
+            "CD": 19.4,
+            "EM": 42.0,
+            "HP%": 10.5
+          },
+          "cv": 19.4,
+          "rolls": 8,
+          "holder": "ID:10000149",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "ID:10000148",
+      "level": "80",
+      "cons": 6,
+      "weapon": "Favonius Lance R5 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "e2086e90111d",
+          "set": "UI_RelicIcon_15048_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "ER 21.4%",
+            "CD 14.0%",
+            "CR 3.1%",
+            "ATK 16"
+          ],
+          "subsRaw": {
+            "ER": 21.4,
+            "CD": 14.0,
+            "CR": 3.1,
+            "ATK": 16.0
+          },
+          "cv": 20.2,
+          "rolls": 8,
+          "holder": "ID:10000148",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "be2591ebecf9",
+          "set": "UI_RelicIcon_15048_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CR 10.5%",
+            "DEF 16",
+            "ATK% 16.9%",
+            "CD 5.4%"
+          ],
+          "subsRaw": {
+            "CR": 10.5,
+            "DEF": 16.0,
+            "ATK%": 16.9,
+            "CD": 5.4
+          },
+          "cv": 26.4,
+          "rolls": 8,
+          "holder": "ID:10000148",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "b8ef0ee6d71a",
+          "set": "UI_RelicIcon_15020_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "CR 7.0%",
+            "CD 21.0%",
+            "ER 16.8%",
+            "HP 239"
+          ],
+          "subsRaw": {
+            "CR": 7.0,
+            "CD": 21.0,
+            "ER": 16.8,
+            "HP": 239.0
+          },
+          "cv": 35.0,
+          "rolls": 9,
+          "holder": "ID:10000148",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "4cf550fb33e4",
+          "set": "UI_RelicIcon_15048_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "CR 3.9%",
+            "CD 19.4%",
+            "EM 58",
+            "HP% 11.1%"
+          ],
+          "subsRaw": {
+            "CR": 3.9,
+            "CD": 19.4,
+            "EM": 58.0,
+            "HP%": 11.1
+          },
+          "cv": 27.2,
+          "rolls": 9,
+          "holder": "ID:10000148",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "22eca06feb20",
+          "set": "UI_RelicIcon_15048_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "ER 12.3%",
+            "DEF% 12.4%",
+            "ATK 33",
+            "CD 20.2%"
+          ],
+          "subsRaw": {
+            "ER": 12.3,
+            "DEF%": 12.4,
+            "ATK": 33.0,
+            "CD": 20.2
+          },
+          "cv": 20.2,
+          "rolls": 9,
+          "holder": "ID:10000148",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Sucrose",
+      "level": "80",
+      "cons": 6,
+      "weapon": "UI_EquipIcon_Catalyst_Pulpfic R5 (Lv.80)",
+      "artifacts": [
+        {
+          "id": "9a0d8775a969",
+          "set": "UI_RelicIcon_15002_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "DEF% 5.8%",
+            "ER 14.9%",
+            "EM 54",
+            "CD 14.8%"
+          ],
+          "subsRaw": {
+            "DEF%": 5.8,
+            "ER": 14.9,
+            "EM": 54.0,
+            "CD": 14.8
+          },
+          "cv": 14.8,
+          "rolls": 9,
+          "holder": "Sucrose",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "89c9b0fe15a7",
+          "set": "UI_RelicIcon_15020_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "ATK% 4.7%",
+            "EM 82",
+            "CR 3.5%",
+            "ER 17.5%"
+          ],
+          "subsRaw": {
+            "ATK%": 4.7,
+            "EM": 82.0,
+            "CR": 3.5,
+            "ER": 17.5
+          },
+          "cv": 7.0,
+          "rolls": 9,
+          "holder": "Sucrose",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "139deb40c4ad",
+          "set": "UI_RelicIcon_15002_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "EM 187",
+          "mainKey": "EM",
+          "subs": [
+            "ER 17.5%",
+            "ATK 35",
+            "DEF% 16.0%",
+            "HP 269"
+          ],
+          "subsRaw": {
+            "ER": 17.5,
+            "ATK": 35.0,
+            "DEF%": 16.0,
+            "HP": 269.0
+          },
+          "cv": 0.0,
+          "rolls": 9,
+          "holder": "Sucrose",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "9edba7e707b1",
+          "set": "UI_RelicIcon_15002_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "EM 187",
+          "mainKey": "EM",
+          "subs": [
+            "HP 717",
+            "ATK% 8.7%",
+            "DEF% 5.1%",
+            "DEF 32"
+          ],
+          "subsRaw": {
+            "HP": 717.0,
+            "ATK%": 8.7,
+            "DEF%": 5.1,
+            "DEF": 32.0
+          },
+          "cv": 0.0,
+          "rolls": 8,
+          "holder": "Sucrose",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "807017d0366d",
+          "set": "UI_RelicIcon_15002_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "EM 187",
+          "mainKey": "EM",
+          "subs": [
+            "ATK 19",
+            "HP 1076",
+            "ATK% 15.2%",
+            "CR 2.7%"
+          ],
+          "subsRaw": {
+            "ATK": 19.0,
+            "HP": 1076.0,
+            "ATK%": 15.2,
+            "CR": 2.7
+          },
+          "cv": 5.4,
+          "rolls": 9,
+          "holder": "Sucrose",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Diona",
+      "level": "77",
+      "cons": 6,
+      "weapon": "Favonius Warbow R5 (Lv.40)",
+      "artifacts": [
+        {
+          "id": "df96bdead627",
+          "set": "UI_RelicIcon_15019_4",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "CD 21.0%",
+            "ER 11.0%",
+            "CR 7.4%",
+            "EM 23"
+          ],
+          "subsRaw": {
+            "CD": 21.0,
+            "ER": 11.0,
+            "CR": 7.4,
+            "EM": 23.0
+          },
+          "cv": 35.8,
+          "rolls": 8,
+          "holder": "Diona",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "5dfda50115d3",
+          "set": "UI_RelicIcon_15043_2",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "CR 2.7%",
+            "ER 23.3%",
+            "CD 14.0%",
+            "HP% 5.8%"
+          ],
+          "subsRaw": {
+            "CR": 2.7,
+            "ER": 23.3,
+            "CD": 14.0,
+            "HP%": 5.8
+          },
+          "cv": 19.4,
+          "rolls": 8,
+          "holder": "Diona",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "095c690f9d65",
+          "set": "UI_RelicIcon_15020_5",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "ER 16.8%",
+            "CR 9.3%",
+            "ATK 14",
+            "CD 7.8%"
+          ],
+          "subsRaw": {
+            "ER": 16.8,
+            "CR": 9.3,
+            "ATK": 14.0,
+            "CD": 7.8
+          },
+          "cv": 26.4,
+          "rolls": 8,
+          "holder": "Diona",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "b80107e55fb8",
+          "set": "UI_RelicIcon_15020_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "CR 9.3%",
+            "EM 42",
+            "ATK 16",
+            "CD 18.7%"
+          ],
+          "subsRaw": {
+            "CR": 9.3,
+            "EM": 42.0,
+            "ATK": 16.0,
+            "CD": 18.7
+          },
+          "cv": 37.3,
+          "rolls": 9,
+          "holder": "Diona",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "ec6f38910342",
+          "set": "UI_RelicIcon_15019_3",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP% 46.6%",
+          "mainKey": "HP%",
+          "subs": [
+            "CR 7.4%",
+            "HP 209",
+            "ATK 29",
+            "CD 25.6%"
+          ],
+          "subsRaw": {
+            "CR": 7.4,
+            "HP": 209.0,
+            "ATK": 29.0,
+            "CD": 25.6
+          },
+          "cv": 40.4,
+          "rolls": 9,
+          "holder": "Diona",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    },
+    {
+      "name": "Tighnari",
+      "level": "90",
+      "cons": 6,
+      "weapon": "Skyward Harp R1 (Lv.90)",
+      "artifacts": [
+        {
+          "id": "f814fbe9fa42",
+          "set": "Wanderer's Troupe",
+          "slot": "Flower",
+          "rarity": 5,
+          "level": 20,
+          "main": "HP 4780",
+          "mainKey": "HP",
+          "subs": [
+            "DEF% 13.9%",
+            "CR 10.1%",
+            "CD 12.4%",
+            "EM 23"
+          ],
+          "subsRaw": {
+            "DEF%": 13.9,
+            "CR": 10.1,
+            "CD": 12.4,
+            "EM": 23.0
+          },
+          "cv": 32.6,
+          "rolls": 8,
+          "holder": "Tighnari",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "683484ff5343",
+          "set": "Wanderer's Troupe",
+          "slot": "Plume",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK 311",
+          "mainKey": "ATK",
+          "subs": [
+            "ER 17.5%",
+            "CR 7.4%",
+            "CD 21.0%",
+            "HP 269"
+          ],
+          "subsRaw": {
+            "ER": 17.5,
+            "CR": 7.4,
+            "CD": 21.0,
+            "HP": 269.0
+          },
+          "cv": 35.8,
+          "rolls": 9,
+          "holder": "Tighnari",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "6b21032daf74",
+          "set": "Wanderer's Troupe",
+          "slot": "Sands",
+          "rarity": 5,
+          "level": 20,
+          "main": "ATK% 46.6%",
+          "mainKey": "ATK%",
+          "subs": [
+            "ER 10.4%",
+            "DEF% 12.4%",
+            "EM 19",
+            "CR 12.8%"
+          ],
+          "subsRaw": {
+            "ER": 10.4,
+            "DEF%": 12.4,
+            "EM": 19.0,
+            "CR": 12.8
+          },
+          "cv": 25.6,
+          "rolls": 9,
+          "holder": "Tighnari",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "5aad741c87c3",
+          "set": "UI_RelicIcon_15019_1",
+          "slot": "Goblet",
+          "rarity": 5,
+          "level": 20,
+          "main": "Dendro% 46.6%",
+          "mainKey": "Dendro%",
+          "subs": [
+            "DEF 16",
+            "EM 70",
+            "CD 18.7%",
+            "CR 3.9%"
+          ],
+          "subsRaw": {
+            "DEF": 16.0,
+            "EM": 70.0,
+            "CD": 18.7,
+            "CR": 3.9
+          },
+          "cv": 26.5,
+          "rolls": 8,
+          "holder": "Tighnari",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        },
+        {
+          "id": "cb5e34ab22d7",
+          "set": "Wanderer's Troupe",
+          "slot": "Circlet",
+          "rarity": 5,
+          "level": 20,
+          "main": "CR 31.1%",
+          "mainKey": "CR",
+          "subs": [
+            "ER 9.7%",
+            "EM 75",
+            "CD 13.2%",
+            "DEF 21"
+          ],
+          "subsRaw": {
+            "ER": 9.7,
+            "EM": 75.0,
+            "CD": 13.2,
+            "DEF": 21.0
+          },
+          "cv": 13.2,
+          "rolls": 9,
+          "holder": "Tighnari",
+          "lastSeen": "2026-12-19 06:54 UTC",
+          "firstSeen": "2026-12-19 06:54 UTC"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-19 06:54 UTC"
+}
