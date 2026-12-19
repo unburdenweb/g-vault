@@ -1,9 +1,10 @@
 {
   "uid": "703458155",
   "artifacts": {
-    "32da8548a62e": {
-      "id": "32da8548a62e",
-      "set": "UI_RelicIcon_15044_4",
+    "1f63ecaec0cc": {
+      "id": "1f63ecaec0cc",
+      "setId": "15044",
+      "set": "A Day Carved From Rising Winds",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -24,12 +25,13 @@
       "cv": 30.2,
       "rolls": 8,
       "holder": "Venti",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "37885e313c66": {
-      "id": "37885e313c66",
-      "set": "UI_RelicIcon_15044_2",
+    "fee4516e28f0": {
+      "id": "fee4516e28f0",
+      "setId": "15044",
+      "set": "A Day Carved From Rising Winds",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -50,12 +52,13 @@
       "cv": 32.6,
       "rolls": 9,
       "holder": "Venti",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "fe5b24b6bd9f": {
-      "id": "fe5b24b6bd9f",
-      "set": "UI_RelicIcon_15002_5",
+    "ebf14117094c": {
+      "id": "ebf14117094c",
+      "setId": "15002",
+      "set": "Viridescent Venerer",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -76,12 +79,13 @@
       "cv": 26.4,
       "rolls": 8,
       "holder": "Venti",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "782ef3a4bf89": {
-      "id": "782ef3a4bf89",
-      "set": "UI_RelicIcon_15044_1",
+    "32b6e39f5539": {
+      "id": "32b6e39f5539",
+      "setId": "15044",
+      "set": "A Day Carved From Rising Winds",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -102,12 +106,13 @@
       "cv": 35.7,
       "rolls": 8,
       "holder": "Venti",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "a31cb5467b02": {
-      "id": "a31cb5467b02",
-      "set": "UI_RelicIcon_15044_3",
+    "1045f98364b1": {
+      "id": "1045f98364b1",
+      "setId": "15044",
+      "set": "A Day Carved From Rising Winds",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -128,11 +133,12 @@
       "cv": 11.7,
       "rolls": 9,
       "holder": "Venti",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "6f11b2a2471d": {
-      "id": "6f11b2a2471d",
+    "a2fe6771d4cb": {
+      "id": "a2fe6771d4cb",
+      "setId": "15032",
       "set": "Golden Troupe",
       "slot": "Flower",
       "rarity": 5,
@@ -154,12 +160,13 @@
       "cv": 24.1,
       "rolls": 8,
       "holder": "Zhongli",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "6f4858f64112": {
-      "id": "6f4858f64112",
-      "set": "UI_RelicIcon_15019_2",
+    "230135ce4ff5": {
+      "id": "230135ce4ff5",
+      "setId": "15019",
+      "set": "Shimenawa's Reminiscence",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -180,12 +187,13 @@
       "cv": 0.0,
       "rolls": 8,
       "holder": "Zhongli",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "eaf50b6e55aa": {
-      "id": "eaf50b6e55aa",
-      "set": "UI_RelicIcon_15020_5",
+    "44b2c6cf7509": {
+      "id": "44b2c6cf7509",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -206,12 +214,13 @@
       "cv": 28.0,
       "rolls": 9,
       "holder": "Zhongli",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "bab27bab4c3d": {
-      "id": "bab27bab4c3d",
-      "set": "UI_RelicIcon_15017_1",
+    "af3fe8b85093": {
+      "id": "af3fe8b85093",
+      "setId": "15017",
+      "set": "Tenacity of the Millelith",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -232,12 +241,13 @@
       "cv": 27.2,
       "rolls": 8,
       "holder": "Zhongli",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "928a8a65e6ac": {
-      "id": "928a8a65e6ac",
-      "set": "UI_RelicIcon_15017_3",
+    "065d8dd8e188": {
+      "id": "065d8dd8e188",
+      "setId": "15017",
+      "set": "Tenacity of the Millelith",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -258,12 +268,13 @@
       "cv": 25.0,
       "rolls": 8,
       "holder": "Zhongli",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "0e1b25479bb1": {
-      "id": "0e1b25479bb1",
-      "set": "UI_RelicIcon_15020_4",
+    "91230bf07d72": {
+      "id": "91230bf07d72",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -284,12 +295,13 @@
       "cv": 46.6,
       "rolls": 9,
       "holder": "Raiden Shogun",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "9dcb7527c766": {
-      "id": "9dcb7527c766",
-      "set": "UI_RelicIcon_15020_2",
+    "294141453348": {
+      "id": "294141453348",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -310,12 +322,13 @@
       "cv": 41.9,
       "rolls": 9,
       "holder": "Raiden Shogun",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "63738ffcf77b": {
-      "id": "63738ffcf77b",
-      "set": "UI_RelicIcon_15020_5",
+    "4ebd40a303f7": {
+      "id": "4ebd40a303f7",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -336,12 +349,13 @@
       "cv": 45.9,
       "rolls": 9,
       "holder": "Raiden Shogun",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "ea4c8a88875a": {
-      "id": "ea4c8a88875a",
-      "set": "UI_RelicIcon_15019_1",
+    "ad6586eaa51b": {
+      "id": "ad6586eaa51b",
+      "setId": "15019",
+      "set": "Shimenawa's Reminiscence",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -362,12 +376,13 @@
       "cv": 41.2,
       "rolls": 9,
       "holder": "Raiden Shogun",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "883fb9509f50": {
-      "id": "883fb9509f50",
-      "set": "UI_RelicIcon_15019_3",
+    "09d2b6684751": {
+      "id": "09d2b6684751",
+      "setId": "15019",
+      "set": "Shimenawa's Reminiscence",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -388,12 +403,13 @@
       "cv": 36.5,
       "rolls": 8,
       "holder": "Raiden Shogun",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "80dc7d05a101": {
-      "id": "80dc7d05a101",
-      "set": "UI_RelicIcon_15025_4",
+    "e979ac69e04e": {
+      "id": "e979ac69e04e",
+      "setId": "15025",
+      "set": "Deepwood Memories",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -414,12 +430,13 @@
       "cv": 27.2,
       "rolls": 8,
       "holder": "Nahida",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "bbf825449864": {
-      "id": "bbf825449864",
-      "set": "UI_RelicIcon_15025_2",
+    "4c2aad18189e": {
+      "id": "4c2aad18189e",
+      "setId": "15025",
+      "set": "Deepwood Memories",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -440,12 +457,13 @@
       "cv": 38.9,
       "rolls": 8,
       "holder": "Nahida",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b2215043be97": {
-      "id": "b2215043be97",
-      "set": "UI_RelicIcon_15025_5",
+    "c86028525831": {
+      "id": "c86028525831",
+      "setId": "15025",
+      "set": "Deepwood Memories",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -466,12 +484,13 @@
       "cv": 0.0,
       "rolls": 8,
       "holder": "Nahida",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "ba2c055a9cdb": {
-      "id": "ba2c055a9cdb",
-      "set": "UI_RelicIcon_15025_1",
+    "94383500125d": {
+      "id": "94383500125d",
+      "setId": "15025",
+      "set": "Deepwood Memories",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -492,11 +511,12 @@
       "cv": 21.8,
       "rolls": 8,
       "holder": "Nahida",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "65af75b3dfe3": {
-      "id": "65af75b3dfe3",
+    "6e2fe2087b72": {
+      "id": "6e2fe2087b72",
+      "setId": "15001",
       "set": "Gladiator's Finale",
       "slot": "Circlet",
       "rarity": 5,
@@ -518,12 +538,13 @@
       "cv": 21.0,
       "rolls": 9,
       "holder": "Nahida",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "f297c25ac0a8": {
-      "id": "f297c25ac0a8",
-      "set": "UI_RelicIcon_15020_4",
+    "ac16e77fac00": {
+      "id": "ac16e77fac00",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -544,11 +565,12 @@
       "cv": 46.6,
       "rolls": 9,
       "holder": "Furina",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "ec430f7e7367": {
-      "id": "ec430f7e7367",
+    "f84e49f0e712": {
+      "id": "f84e49f0e712",
+      "setId": "15032",
       "set": "Golden Troupe",
       "slot": "Plume",
       "rarity": 5,
@@ -570,11 +592,12 @@
       "cv": 44.4,
       "rolls": 8,
       "holder": "Furina",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "a555f1794201": {
-      "id": "a555f1794201",
+    "ce994f159da7": {
+      "id": "ce994f159da7",
+      "setId": "15032",
       "set": "Golden Troupe",
       "slot": "Sands",
       "rarity": 5,
@@ -596,11 +619,12 @@
       "cv": 31.9,
       "rolls": 9,
       "holder": "Furina",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b1d68c9b8517": {
-      "id": "b1d68c9b8517",
+    "b0e686a1e19a": {
+      "id": "b0e686a1e19a",
+      "setId": "15032",
       "set": "Golden Troupe",
       "slot": "Goblet",
       "rarity": 5,
@@ -622,11 +646,12 @@
       "cv": 30.3,
       "rolls": 9,
       "holder": "Furina",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "0e674153fc6c": {
-      "id": "0e674153fc6c",
+    "6b307866ac99": {
+      "id": "6b307866ac99",
+      "setId": "15032",
       "set": "Golden Troupe",
       "slot": "Circlet",
       "rarity": 5,
@@ -648,12 +673,13 @@
       "cv": 24.1,
       "rolls": 9,
       "holder": "Furina",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "d9b8f76f887f": {
-      "id": "d9b8f76f887f",
-      "set": "UI_RelicIcon_15038_4",
+    "47d43bb987ea": {
+      "id": "47d43bb987ea",
+      "setId": "15038",
+      "set": "Obsidian Codex",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -674,12 +700,13 @@
       "cv": 34.2,
       "rolls": 8,
       "holder": "Mavuika",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "124b6bfa1579": {
-      "id": "124b6bfa1579",
-      "set": "UI_RelicIcon_15038_2",
+    "a4adae567feb": {
+      "id": "a4adae567feb",
+      "setId": "15038",
+      "set": "Obsidian Codex",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -700,12 +727,13 @@
       "cv": 37.3,
       "rolls": 8,
       "holder": "Mavuika",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "e30c323906e3": {
-      "id": "e30c323906e3",
-      "set": "UI_RelicIcon_15038_5",
+    "35004147fa33": {
+      "id": "35004147fa33",
+      "setId": "15038",
+      "set": "Obsidian Codex",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -726,12 +754,13 @@
       "cv": 32.6,
       "rolls": 9,
       "holder": "Mavuika",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "2ea80762f3b5": {
-      "id": "2ea80762f3b5",
-      "set": "UI_RelicIcon_15020_1",
+    "204edb6cbee7": {
+      "id": "204edb6cbee7",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -752,12 +781,13 @@
       "cv": 39.6,
       "rolls": 9,
       "holder": "Mavuika",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "9c5873a5be8f": {
-      "id": "9c5873a5be8f",
-      "set": "UI_RelicIcon_15038_3",
+    "13c2af916796": {
+      "id": "13c2af916796",
+      "setId": "15038",
+      "set": "Obsidian Codex",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -778,12 +808,13 @@
       "cv": 26.4,
       "rolls": 9,
       "holder": "Mavuika",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "d558f522599d": {
-      "id": "d558f522599d",
-      "set": "UI_RelicIcon_15042_4",
+    "d3e8b3575c34": {
+      "id": "d3e8b3575c34",
+      "setId": "15042",
+      "set": "Silken Moon's Serenade",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -803,13 +834,14 @@
       },
       "cv": 34.2,
       "rolls": 9,
-      "holder": "ID:10000125",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Columbina",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "c3dbb35ebb10": {
-      "id": "c3dbb35ebb10",
-      "set": "UI_RelicIcon_15042_2",
+    "b0bc16bfaab2": {
+      "id": "b0bc16bfaab2",
+      "setId": "15042",
+      "set": "Silken Moon's Serenade",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -829,13 +861,14 @@
       },
       "cv": 27.2,
       "rolls": 9,
-      "holder": "ID:10000125",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Columbina",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b0e9b9ffc864": {
-      "id": "b0e9b9ffc864",
-      "set": "UI_RelicIcon_15042_5",
+    "e3fa115f23e1": {
+      "id": "e3fa115f23e1",
+      "setId": "15042",
+      "set": "Silken Moon's Serenade",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -855,13 +888,14 @@
       },
       "cv": 28.7,
       "rolls": 8,
-      "holder": "ID:10000125",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Columbina",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "52f5ad349f6d": {
-      "id": "52f5ad349f6d",
-      "set": "UI_RelicIcon_15020_1",
+    "426738b09e2a": {
+      "id": "426738b09e2a",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -881,13 +915,14 @@
       },
       "cv": 41.1,
       "rolls": 9,
-      "holder": "ID:10000125",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Columbina",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b82865de89d6": {
-      "id": "b82865de89d6",
-      "set": "UI_RelicIcon_15042_3",
+    "4ad94a358e37": {
+      "id": "4ad94a358e37",
+      "setId": "15042",
+      "set": "Silken Moon's Serenade",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -907,13 +942,14 @@
       },
       "cv": 27.2,
       "rolls": 8,
-      "holder": "ID:10000125",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Columbina",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b57d8cd75f5a": {
-      "id": "b57d8cd75f5a",
-      "set": "UI_RelicIcon_15046_4",
+    "177a5ccb14a8": {
+      "id": "177a5ccb14a8",
+      "setId": "15046",
+      "set": "Disenchantment in Deep Shadow",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -933,13 +969,14 @@
       },
       "cv": 40.4,
       "rolls": 9,
-      "holder": "ID:10000149",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Anastasya",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "49c09ae2cf73": {
-      "id": "49c09ae2cf73",
-      "set": "UI_RelicIcon_15046_2",
+    "81b6f878cdd8": {
+      "id": "81b6f878cdd8",
+      "setId": "15046",
+      "set": "Disenchantment in Deep Shadow",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -959,13 +996,14 @@
       },
       "cv": 34.2,
       "rolls": 9,
-      "holder": "ID:10000149",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Anastasya",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "123c4415a401": {
-      "id": "123c4415a401",
-      "set": "UI_RelicIcon_15046_5",
+    "fd6a8284e74c": {
+      "id": "fd6a8284e74c",
+      "setId": "15046",
+      "set": "Disenchantment in Deep Shadow",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -985,13 +1023,14 @@
       },
       "cv": 26.5,
       "rolls": 8,
-      "holder": "ID:10000149",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Anastasya",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "bd8ac03620e4": {
-      "id": "bd8ac03620e4",
-      "set": "UI_RelicIcon_15020_1",
+    "821244df4d2d": {
+      "id": "821244df4d2d",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -1011,13 +1050,14 @@
       },
       "cv": 50.6,
       "rolls": 9,
-      "holder": "ID:10000149",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Anastasya",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "015852ca373e": {
-      "id": "015852ca373e",
-      "set": "UI_RelicIcon_15046_3",
+    "d7fa9b24b1bd": {
+      "id": "d7fa9b24b1bd",
+      "setId": "15046",
+      "set": "Disenchantment in Deep Shadow",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -1037,13 +1077,14 @@
       },
       "cv": 19.4,
       "rolls": 8,
-      "holder": "ID:10000149",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Anastasya",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "e2086e90111d": {
-      "id": "e2086e90111d",
-      "set": "UI_RelicIcon_15048_4",
+    "c9d2b6dd44d8": {
+      "id": "c9d2b6dd44d8",
+      "setId": "15048",
+      "set": "Set 15048",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -1063,13 +1104,14 @@
       },
       "cv": 20.2,
       "rolls": 8,
-      "holder": "ID:10000148",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Alyosha",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "be2591ebecf9": {
-      "id": "be2591ebecf9",
-      "set": "UI_RelicIcon_15048_2",
+    "ec82bc15be74": {
+      "id": "ec82bc15be74",
+      "setId": "15048",
+      "set": "Set 15048",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -1089,13 +1131,14 @@
       },
       "cv": 26.4,
       "rolls": 8,
-      "holder": "ID:10000148",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Alyosha",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b8ef0ee6d71a": {
-      "id": "b8ef0ee6d71a",
-      "set": "UI_RelicIcon_15020_5",
+    "ba1c442d06af": {
+      "id": "ba1c442d06af",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -1115,13 +1158,14 @@
       },
       "cv": 35.0,
       "rolls": 9,
-      "holder": "ID:10000148",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Alyosha",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "4cf550fb33e4": {
-      "id": "4cf550fb33e4",
-      "set": "UI_RelicIcon_15048_1",
+    "61c727b51f63": {
+      "id": "61c727b51f63",
+      "setId": "15048",
+      "set": "Set 15048",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -1141,13 +1185,14 @@
       },
       "cv": 27.2,
       "rolls": 9,
-      "holder": "ID:10000148",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Alyosha",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "22eca06feb20": {
-      "id": "22eca06feb20",
-      "set": "UI_RelicIcon_15048_3",
+    "2c1db56bd304": {
+      "id": "2c1db56bd304",
+      "setId": "15048",
+      "set": "Set 15048",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -1167,13 +1212,14 @@
       },
       "cv": 20.2,
       "rolls": 9,
-      "holder": "ID:10000148",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "holder": "Alyosha",
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "9a0d8775a969": {
-      "id": "9a0d8775a969",
-      "set": "UI_RelicIcon_15002_4",
+    "54b0dd363995": {
+      "id": "54b0dd363995",
+      "setId": "15002",
+      "set": "Viridescent Venerer",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -1194,12 +1240,13 @@
       "cv": 14.8,
       "rolls": 9,
       "holder": "Sucrose",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "89c9b0fe15a7": {
-      "id": "89c9b0fe15a7",
-      "set": "UI_RelicIcon_15020_2",
+    "0ab936830588": {
+      "id": "0ab936830588",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -1220,12 +1267,13 @@
       "cv": 7.0,
       "rolls": 9,
       "holder": "Sucrose",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "139deb40c4ad": {
-      "id": "139deb40c4ad",
-      "set": "UI_RelicIcon_15002_5",
+    "48316e8f1218": {
+      "id": "48316e8f1218",
+      "setId": "15002",
+      "set": "Viridescent Venerer",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -1246,12 +1294,13 @@
       "cv": 0.0,
       "rolls": 9,
       "holder": "Sucrose",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "9edba7e707b1": {
-      "id": "9edba7e707b1",
-      "set": "UI_RelicIcon_15002_1",
+    "36a065de3665": {
+      "id": "36a065de3665",
+      "setId": "15002",
+      "set": "Viridescent Venerer",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -1272,12 +1321,13 @@
       "cv": 0.0,
       "rolls": 8,
       "holder": "Sucrose",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "807017d0366d": {
-      "id": "807017d0366d",
-      "set": "UI_RelicIcon_15002_3",
+    "671135d5f395": {
+      "id": "671135d5f395",
+      "setId": "15002",
+      "set": "Viridescent Venerer",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -1298,12 +1348,13 @@
       "cv": 5.4,
       "rolls": 9,
       "holder": "Sucrose",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "df96bdead627": {
-      "id": "df96bdead627",
-      "set": "UI_RelicIcon_15019_4",
+    "0c64fde2b467": {
+      "id": "0c64fde2b467",
+      "setId": "15019",
+      "set": "Shimenawa's Reminiscence",
       "slot": "Flower",
       "rarity": 5,
       "level": 20,
@@ -1324,12 +1375,13 @@
       "cv": 35.8,
       "rolls": 8,
       "holder": "Diona",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "5dfda50115d3": {
-      "id": "5dfda50115d3",
-      "set": "UI_RelicIcon_15043_2",
+    "ad7806b50f45": {
+      "id": "ad7806b50f45",
+      "setId": "15043",
+      "set": "Aubade of Morningstar and Moon",
       "slot": "Plume",
       "rarity": 5,
       "level": 20,
@@ -1350,12 +1402,13 @@
       "cv": 19.4,
       "rolls": 8,
       "holder": "Diona",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "095c690f9d65": {
-      "id": "095c690f9d65",
-      "set": "UI_RelicIcon_15020_5",
+    "bc600de545f0": {
+      "id": "bc600de545f0",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Sands",
       "rarity": 5,
       "level": 20,
@@ -1376,12 +1429,13 @@
       "cv": 26.4,
       "rolls": 8,
       "holder": "Diona",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "b80107e55fb8": {
-      "id": "b80107e55fb8",
-      "set": "UI_RelicIcon_15020_1",
+    "15cd6bbea7f4": {
+      "id": "15cd6bbea7f4",
+      "setId": "15020",
+      "set": "Emblem of Severed Fate",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -1402,12 +1456,13 @@
       "cv": 37.3,
       "rolls": 9,
       "holder": "Diona",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "ec6f38910342": {
-      "id": "ec6f38910342",
-      "set": "UI_RelicIcon_15019_3",
+    "7da765d3e315": {
+      "id": "7da765d3e315",
+      "setId": "15019",
+      "set": "Shimenawa's Reminiscence",
       "slot": "Circlet",
       "rarity": 5,
       "level": 20,
@@ -1428,11 +1483,12 @@
       "cv": 40.4,
       "rolls": 9,
       "holder": "Diona",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "f814fbe9fa42": {
-      "id": "f814fbe9fa42",
+    "f0fc9ddaf3b7": {
+      "id": "f0fc9ddaf3b7",
+      "setId": "15003",
       "set": "Wanderer's Troupe",
       "slot": "Flower",
       "rarity": 5,
@@ -1454,11 +1510,12 @@
       "cv": 32.6,
       "rolls": 8,
       "holder": "Tighnari",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "683484ff5343": {
-      "id": "683484ff5343",
+    "30f119d8e30a": {
+      "id": "30f119d8e30a",
+      "setId": "15003",
       "set": "Wanderer's Troupe",
       "slot": "Plume",
       "rarity": 5,
@@ -1480,11 +1537,12 @@
       "cv": 35.8,
       "rolls": 9,
       "holder": "Tighnari",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "6b21032daf74": {
-      "id": "6b21032daf74",
+    "9c9af6d37ab2": {
+      "id": "9c9af6d37ab2",
+      "setId": "15003",
       "set": "Wanderer's Troupe",
       "slot": "Sands",
       "rarity": 5,
@@ -1506,12 +1564,13 @@
       "cv": 25.6,
       "rolls": 9,
       "holder": "Tighnari",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "5aad741c87c3": {
-      "id": "5aad741c87c3",
-      "set": "UI_RelicIcon_15019_1",
+    "e14a9b86acd6": {
+      "id": "e14a9b86acd6",
+      "setId": "15019",
+      "set": "Shimenawa's Reminiscence",
       "slot": "Goblet",
       "rarity": 5,
       "level": 20,
@@ -1532,11 +1591,12 @@
       "cv": 26.5,
       "rolls": 8,
       "holder": "Tighnari",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     },
-    "cb5e34ab22d7": {
-      "id": "cb5e34ab22d7",
+    "1d05b2c81710": {
+      "id": "1d05b2c81710",
+      "setId": "15003",
       "set": "Wanderer's Troupe",
       "slot": "Circlet",
       "rarity": 5,
@@ -1558,8 +1618,8 @@
       "cv": 13.2,
       "rolls": 9,
       "holder": "Tighnari",
-      "lastSeen": "2026-12-19 06:57 UTC",
-      "firstSeen": "2026-12-19 06:54 UTC"
+      "lastSeen": "2026-12-19 06:59 UTC",
+      "firstSeen": "2026-12-19 06:59 UTC"
     }
   },
   "showcase": [
@@ -1570,8 +1630,9 @@
       "weapon": "Amos' Bow R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "32da8548a62e",
-          "set": "UI_RelicIcon_15044_4",
+          "id": "1f63ecaec0cc",
+          "setId": "15044",
+          "set": "A Day Carved From Rising Winds",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -1592,11 +1653,13 @@
           "cv": 30.2,
           "rolls": 8,
           "holder": "Venti",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "37885e313c66",
-          "set": "UI_RelicIcon_15044_2",
+          "id": "fee4516e28f0",
+          "setId": "15044",
+          "set": "A Day Carved From Rising Winds",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -1617,11 +1680,13 @@
           "cv": 32.6,
           "rolls": 9,
           "holder": "Venti",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "fe5b24b6bd9f",
-          "set": "UI_RelicIcon_15002_5",
+          "id": "ebf14117094c",
+          "setId": "15002",
+          "set": "Viridescent Venerer",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -1642,11 +1707,13 @@
           "cv": 26.4,
           "rolls": 8,
           "holder": "Venti",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "782ef3a4bf89",
-          "set": "UI_RelicIcon_15044_1",
+          "id": "32b6e39f5539",
+          "setId": "15044",
+          "set": "A Day Carved From Rising Winds",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -1667,11 +1734,13 @@
           "cv": 35.7,
           "rolls": 8,
           "holder": "Venti",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "a31cb5467b02",
-          "set": "UI_RelicIcon_15044_3",
+          "id": "1045f98364b1",
+          "setId": "15044",
+          "set": "A Day Carved From Rising Winds",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -1692,7 +1761,8 @@
           "cv": 11.7,
           "rolls": 9,
           "holder": "Venti",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -1703,7 +1773,8 @@
       "weapon": "Primordial Jade Winged-Spear R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "6f11b2a2471d",
+          "id": "a2fe6771d4cb",
+          "setId": "15032",
           "set": "Golden Troupe",
           "slot": "Flower",
           "rarity": 5,
@@ -1725,11 +1796,13 @@
           "cv": 24.1,
           "rolls": 8,
           "holder": "Zhongli",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "6f4858f64112",
-          "set": "UI_RelicIcon_15019_2",
+          "id": "230135ce4ff5",
+          "setId": "15019",
+          "set": "Shimenawa's Reminiscence",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -1750,11 +1823,13 @@
           "cv": 0.0,
           "rolls": 8,
           "holder": "Zhongli",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "eaf50b6e55aa",
-          "set": "UI_RelicIcon_15020_5",
+          "id": "44b2c6cf7509",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -1775,11 +1850,13 @@
           "cv": 28.0,
           "rolls": 9,
           "holder": "Zhongli",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "bab27bab4c3d",
-          "set": "UI_RelicIcon_15017_1",
+          "id": "af3fe8b85093",
+          "setId": "15017",
+          "set": "Tenacity of the Millelith",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -1800,11 +1877,13 @@
           "cv": 27.2,
           "rolls": 8,
           "holder": "Zhongli",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "928a8a65e6ac",
-          "set": "UI_RelicIcon_15017_3",
+          "id": "065d8dd8e188",
+          "setId": "15017",
+          "set": "Tenacity of the Millelith",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -1825,7 +1904,8 @@
           "cv": 25.0,
           "rolls": 8,
           "holder": "Zhongli",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -1836,8 +1916,9 @@
       "weapon": "Engulfing Lightning R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "0e1b25479bb1",
-          "set": "UI_RelicIcon_15020_4",
+          "id": "91230bf07d72",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -1858,11 +1939,13 @@
           "cv": 46.6,
           "rolls": 9,
           "holder": "Raiden Shogun",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "9dcb7527c766",
-          "set": "UI_RelicIcon_15020_2",
+          "id": "294141453348",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -1883,11 +1966,13 @@
           "cv": 41.9,
           "rolls": 9,
           "holder": "Raiden Shogun",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "63738ffcf77b",
-          "set": "UI_RelicIcon_15020_5",
+          "id": "4ebd40a303f7",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -1908,11 +1993,13 @@
           "cv": 45.9,
           "rolls": 9,
           "holder": "Raiden Shogun",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "ea4c8a88875a",
-          "set": "UI_RelicIcon_15019_1",
+          "id": "ad6586eaa51b",
+          "setId": "15019",
+          "set": "Shimenawa's Reminiscence",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -1933,11 +2020,13 @@
           "cv": 41.2,
           "rolls": 9,
           "holder": "Raiden Shogun",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "883fb9509f50",
-          "set": "UI_RelicIcon_15019_3",
+          "id": "09d2b6684751",
+          "setId": "15019",
+          "set": "Shimenawa's Reminiscence",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -1958,7 +2047,8 @@
           "cv": 36.5,
           "rolls": 8,
           "holder": "Raiden Shogun",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -1969,8 +2059,9 @@
       "weapon": "Etherlight Spindlelute R5 (Lv.90)",
       "artifacts": [
         {
-          "id": "80dc7d05a101",
-          "set": "UI_RelicIcon_15025_4",
+          "id": "e979ac69e04e",
+          "setId": "15025",
+          "set": "Deepwood Memories",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -1991,11 +2082,13 @@
           "cv": 27.2,
           "rolls": 8,
           "holder": "Nahida",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "bbf825449864",
-          "set": "UI_RelicIcon_15025_2",
+          "id": "4c2aad18189e",
+          "setId": "15025",
+          "set": "Deepwood Memories",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2016,11 +2109,13 @@
           "cv": 38.9,
           "rolls": 8,
           "holder": "Nahida",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "b2215043be97",
-          "set": "UI_RelicIcon_15025_5",
+          "id": "c86028525831",
+          "setId": "15025",
+          "set": "Deepwood Memories",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2041,11 +2136,13 @@
           "cv": 0.0,
           "rolls": 8,
           "holder": "Nahida",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "ba2c055a9cdb",
-          "set": "UI_RelicIcon_15025_1",
+          "id": "94383500125d",
+          "setId": "15025",
+          "set": "Deepwood Memories",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2066,10 +2163,12 @@
           "cv": 21.8,
           "rolls": 8,
           "holder": "Nahida",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "65af75b3dfe3",
+          "id": "6e2fe2087b72",
+          "setId": "15001",
           "set": "Gladiator's Finale",
           "slot": "Circlet",
           "rarity": 5,
@@ -2091,7 +2190,8 @@
           "cv": 21.0,
           "rolls": 9,
           "holder": "Nahida",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -2099,11 +2199,12 @@
       "name": "Furina",
       "level": "90",
       "cons": 2,
-      "weapon": "UI_EquipIcon_Sword_Regalis R1 (Lv.90)",
+      "weapon": "Splendor of Tranquil Waters R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "f297c25ac0a8",
-          "set": "UI_RelicIcon_15020_4",
+          "id": "ac16e77fac00",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2124,10 +2225,12 @@
           "cv": 46.6,
           "rolls": 9,
           "holder": "Furina",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "ec430f7e7367",
+          "id": "f84e49f0e712",
+          "setId": "15032",
           "set": "Golden Troupe",
           "slot": "Plume",
           "rarity": 5,
@@ -2149,10 +2252,12 @@
           "cv": 44.4,
           "rolls": 8,
           "holder": "Furina",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "a555f1794201",
+          "id": "ce994f159da7",
+          "setId": "15032",
           "set": "Golden Troupe",
           "slot": "Sands",
           "rarity": 5,
@@ -2174,10 +2279,12 @@
           "cv": 31.9,
           "rolls": 9,
           "holder": "Furina",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "b1d68c9b8517",
+          "id": "b0e686a1e19a",
+          "setId": "15032",
           "set": "Golden Troupe",
           "slot": "Goblet",
           "rarity": 5,
@@ -2199,10 +2306,12 @@
           "cv": 30.3,
           "rolls": 9,
           "holder": "Furina",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "0e674153fc6c",
+          "id": "6b307866ac99",
+          "setId": "15032",
           "set": "Golden Troupe",
           "slot": "Circlet",
           "rarity": 5,
@@ -2224,7 +2333,8 @@
           "cv": 24.1,
           "rolls": 9,
           "holder": "Furina",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -2235,8 +2345,9 @@
       "weapon": "A Thousand Blazing Suns R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "d9b8f76f887f",
-          "set": "UI_RelicIcon_15038_4",
+          "id": "47d43bb987ea",
+          "setId": "15038",
+          "set": "Obsidian Codex",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2257,11 +2368,13 @@
           "cv": 34.2,
           "rolls": 8,
           "holder": "Mavuika",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "124b6bfa1579",
-          "set": "UI_RelicIcon_15038_2",
+          "id": "a4adae567feb",
+          "setId": "15038",
+          "set": "Obsidian Codex",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2282,11 +2395,13 @@
           "cv": 37.3,
           "rolls": 8,
           "holder": "Mavuika",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "e30c323906e3",
-          "set": "UI_RelicIcon_15038_5",
+          "id": "35004147fa33",
+          "setId": "15038",
+          "set": "Obsidian Codex",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2307,11 +2422,13 @@
           "cv": 32.6,
           "rolls": 9,
           "holder": "Mavuika",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "2ea80762f3b5",
-          "set": "UI_RelicIcon_15020_1",
+          "id": "204edb6cbee7",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2332,11 +2449,13 @@
           "cv": 39.6,
           "rolls": 9,
           "holder": "Mavuika",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "9c5873a5be8f",
-          "set": "UI_RelicIcon_15038_3",
+          "id": "13c2af916796",
+          "setId": "15038",
+          "set": "Obsidian Codex",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -2357,19 +2476,21 @@
           "cv": 26.4,
           "rolls": 9,
           "holder": "Mavuika",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
     {
-      "name": "ID:10000125",
+      "name": "Columbina",
       "level": "90",
       "cons": 2,
-      "weapon": "UI_EquipIcon_Catalyst_Brisingamen R1 (Lv.90)",
+      "weapon": "Nocturne's Curtain Call R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "d558f522599d",
-          "set": "UI_RelicIcon_15042_4",
+          "id": "d3e8b3575c34",
+          "setId": "15042",
+          "set": "Silken Moon's Serenade",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2389,12 +2510,14 @@
           },
           "cv": 34.2,
           "rolls": 9,
-          "holder": "ID:10000125",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Columbina",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "c3dbb35ebb10",
-          "set": "UI_RelicIcon_15042_2",
+          "id": "b0bc16bfaab2",
+          "setId": "15042",
+          "set": "Silken Moon's Serenade",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2414,12 +2537,14 @@
           },
           "cv": 27.2,
           "rolls": 9,
-          "holder": "ID:10000125",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Columbina",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "b0e9b9ffc864",
-          "set": "UI_RelicIcon_15042_5",
+          "id": "e3fa115f23e1",
+          "setId": "15042",
+          "set": "Silken Moon's Serenade",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2439,12 +2564,14 @@
           },
           "cv": 28.7,
           "rolls": 8,
-          "holder": "ID:10000125",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Columbina",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "52f5ad349f6d",
-          "set": "UI_RelicIcon_15020_1",
+          "id": "426738b09e2a",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2464,12 +2591,14 @@
           },
           "cv": 41.1,
           "rolls": 9,
-          "holder": "ID:10000125",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Columbina",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "b82865de89d6",
-          "set": "UI_RelicIcon_15042_3",
+          "id": "4ad94a358e37",
+          "setId": "15042",
+          "set": "Silken Moon's Serenade",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -2489,20 +2618,22 @@
           },
           "cv": 27.2,
           "rolls": 8,
-          "holder": "ID:10000125",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Columbina",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
     {
-      "name": "ID:10000149",
+      "name": "Anastasya",
       "level": "89",
       "cons": 0,
-      "weapon": "UI_EquipIcon_Bow_Narukami R1 (Lv.90)",
+      "weapon": "Thundering Pulse R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "b57d8cd75f5a",
-          "set": "UI_RelicIcon_15046_4",
+          "id": "177a5ccb14a8",
+          "setId": "15046",
+          "set": "Disenchantment in Deep Shadow",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2522,12 +2653,14 @@
           },
           "cv": 40.4,
           "rolls": 9,
-          "holder": "ID:10000149",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Anastasya",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "49c09ae2cf73",
-          "set": "UI_RelicIcon_15046_2",
+          "id": "81b6f878cdd8",
+          "setId": "15046",
+          "set": "Disenchantment in Deep Shadow",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2547,12 +2680,14 @@
           },
           "cv": 34.2,
           "rolls": 9,
-          "holder": "ID:10000149",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Anastasya",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "123c4415a401",
-          "set": "UI_RelicIcon_15046_5",
+          "id": "fd6a8284e74c",
+          "setId": "15046",
+          "set": "Disenchantment in Deep Shadow",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2572,12 +2707,14 @@
           },
           "cv": 26.5,
           "rolls": 8,
-          "holder": "ID:10000149",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Anastasya",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "bd8ac03620e4",
-          "set": "UI_RelicIcon_15020_1",
+          "id": "821244df4d2d",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2597,12 +2734,14 @@
           },
           "cv": 50.6,
           "rolls": 9,
-          "holder": "ID:10000149",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Anastasya",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "015852ca373e",
-          "set": "UI_RelicIcon_15046_3",
+          "id": "d7fa9b24b1bd",
+          "setId": "15046",
+          "set": "Disenchantment in Deep Shadow",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -2622,20 +2761,22 @@
           },
           "cv": 19.4,
           "rolls": 8,
-          "holder": "ID:10000149",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Anastasya",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
     {
-      "name": "ID:10000148",
+      "name": "Alyosha",
       "level": "80",
       "cons": 6,
       "weapon": "Favonius Lance R5 (Lv.90)",
       "artifacts": [
         {
-          "id": "e2086e90111d",
-          "set": "UI_RelicIcon_15048_4",
+          "id": "c9d2b6dd44d8",
+          "setId": "15048",
+          "set": "Set 15048",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2655,12 +2796,14 @@
           },
           "cv": 20.2,
           "rolls": 8,
-          "holder": "ID:10000148",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Alyosha",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "be2591ebecf9",
-          "set": "UI_RelicIcon_15048_2",
+          "id": "ec82bc15be74",
+          "setId": "15048",
+          "set": "Set 15048",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2680,12 +2823,14 @@
           },
           "cv": 26.4,
           "rolls": 8,
-          "holder": "ID:10000148",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Alyosha",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "b8ef0ee6d71a",
-          "set": "UI_RelicIcon_15020_5",
+          "id": "ba1c442d06af",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2705,12 +2850,14 @@
           },
           "cv": 35.0,
           "rolls": 9,
-          "holder": "ID:10000148",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Alyosha",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "4cf550fb33e4",
-          "set": "UI_RelicIcon_15048_1",
+          "id": "61c727b51f63",
+          "setId": "15048",
+          "set": "Set 15048",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2730,12 +2877,14 @@
           },
           "cv": 27.2,
           "rolls": 9,
-          "holder": "ID:10000148",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Alyosha",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "22eca06feb20",
-          "set": "UI_RelicIcon_15048_3",
+          "id": "2c1db56bd304",
+          "setId": "15048",
+          "set": "Set 15048",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -2755,8 +2904,9 @@
           },
           "cv": 20.2,
           "rolls": 9,
-          "holder": "ID:10000148",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "holder": "Alyosha",
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -2764,11 +2914,12 @@
       "name": "Sucrose",
       "level": "80",
       "cons": 6,
-      "weapon": "UI_EquipIcon_Catalyst_Pulpfic R5 (Lv.80)",
+      "weapon": "Thrilling Tales R5 (Lv.80)",
       "artifacts": [
         {
-          "id": "9a0d8775a969",
-          "set": "UI_RelicIcon_15002_4",
+          "id": "54b0dd363995",
+          "setId": "15002",
+          "set": "Viridescent Venerer",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2789,11 +2940,13 @@
           "cv": 14.8,
           "rolls": 9,
           "holder": "Sucrose",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "89c9b0fe15a7",
-          "set": "UI_RelicIcon_15020_2",
+          "id": "0ab936830588",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2814,11 +2967,13 @@
           "cv": 7.0,
           "rolls": 9,
           "holder": "Sucrose",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "139deb40c4ad",
-          "set": "UI_RelicIcon_15002_5",
+          "id": "48316e8f1218",
+          "setId": "15002",
+          "set": "Viridescent Venerer",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2839,11 +2994,13 @@
           "cv": 0.0,
           "rolls": 9,
           "holder": "Sucrose",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "9edba7e707b1",
-          "set": "UI_RelicIcon_15002_1",
+          "id": "36a065de3665",
+          "setId": "15002",
+          "set": "Viridescent Venerer",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2864,11 +3021,13 @@
           "cv": 0.0,
           "rolls": 8,
           "holder": "Sucrose",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "807017d0366d",
-          "set": "UI_RelicIcon_15002_3",
+          "id": "671135d5f395",
+          "setId": "15002",
+          "set": "Viridescent Venerer",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -2889,7 +3048,8 @@
           "cv": 5.4,
           "rolls": 9,
           "holder": "Sucrose",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -2900,8 +3060,9 @@
       "weapon": "Favonius Warbow R5 (Lv.40)",
       "artifacts": [
         {
-          "id": "df96bdead627",
-          "set": "UI_RelicIcon_15019_4",
+          "id": "0c64fde2b467",
+          "setId": "15019",
+          "set": "Shimenawa's Reminiscence",
           "slot": "Flower",
           "rarity": 5,
           "level": 20,
@@ -2922,11 +3083,13 @@
           "cv": 35.8,
           "rolls": 8,
           "holder": "Diona",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "5dfda50115d3",
-          "set": "UI_RelicIcon_15043_2",
+          "id": "ad7806b50f45",
+          "setId": "15043",
+          "set": "Aubade of Morningstar and Moon",
           "slot": "Plume",
           "rarity": 5,
           "level": 20,
@@ -2947,11 +3110,13 @@
           "cv": 19.4,
           "rolls": 8,
           "holder": "Diona",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "095c690f9d65",
-          "set": "UI_RelicIcon_15020_5",
+          "id": "bc600de545f0",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Sands",
           "rarity": 5,
           "level": 20,
@@ -2972,11 +3137,13 @@
           "cv": 26.4,
           "rolls": 8,
           "holder": "Diona",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "b80107e55fb8",
-          "set": "UI_RelicIcon_15020_1",
+          "id": "15cd6bbea7f4",
+          "setId": "15020",
+          "set": "Emblem of Severed Fate",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -2997,11 +3164,13 @@
           "cv": 37.3,
           "rolls": 9,
           "holder": "Diona",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "ec6f38910342",
-          "set": "UI_RelicIcon_15019_3",
+          "id": "7da765d3e315",
+          "setId": "15019",
+          "set": "Shimenawa's Reminiscence",
           "slot": "Circlet",
           "rarity": 5,
           "level": 20,
@@ -3022,7 +3191,8 @@
           "cv": 40.4,
           "rolls": 9,
           "holder": "Diona",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     },
@@ -3033,7 +3203,8 @@
       "weapon": "Skyward Harp R1 (Lv.90)",
       "artifacts": [
         {
-          "id": "f814fbe9fa42",
+          "id": "f0fc9ddaf3b7",
+          "setId": "15003",
           "set": "Wanderer's Troupe",
           "slot": "Flower",
           "rarity": 5,
@@ -3055,10 +3226,12 @@
           "cv": 32.6,
           "rolls": 8,
           "holder": "Tighnari",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "683484ff5343",
+          "id": "30f119d8e30a",
+          "setId": "15003",
           "set": "Wanderer's Troupe",
           "slot": "Plume",
           "rarity": 5,
@@ -3080,10 +3253,12 @@
           "cv": 35.8,
           "rolls": 9,
           "holder": "Tighnari",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "6b21032daf74",
+          "id": "9c9af6d37ab2",
+          "setId": "15003",
           "set": "Wanderer's Troupe",
           "slot": "Sands",
           "rarity": 5,
@@ -3105,11 +3280,13 @@
           "cv": 25.6,
           "rolls": 9,
           "holder": "Tighnari",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "5aad741c87c3",
-          "set": "UI_RelicIcon_15019_1",
+          "id": "e14a9b86acd6",
+          "setId": "15019",
+          "set": "Shimenawa's Reminiscence",
           "slot": "Goblet",
           "rarity": 5,
           "level": 20,
@@ -3130,10 +3307,12 @@
           "cv": 26.5,
           "rolls": 8,
           "holder": "Tighnari",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         },
         {
-          "id": "cb5e34ab22d7",
+          "id": "1d05b2c81710",
+          "setId": "15003",
           "set": "Wanderer's Troupe",
           "slot": "Circlet",
           "rarity": 5,
@@ -3155,10 +3334,11 @@
           "cv": 13.2,
           "rolls": 9,
           "holder": "Tighnari",
-          "lastSeen": "2026-12-19 06:57 UTC"
+          "lastSeen": "2026-12-19 06:59 UTC",
+          "firstSeen": "2026-12-19 06:59 UTC"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-19 06:57 UTC"
+  "updatedAt": "2026-12-19 06:59 UTC"
 }
